@@ -1,0 +1,31 @@
+name: Feature Request
+description: Suggest a new feature or improvement for Zonu P2P
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Share your idea to make **Zonu P2P** even better!
+  - type: textarea
+    id: summary
+    attributes:
+      label: Feature summary
+      description: A clear and concise description of the feature you would like.
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem does this solve?
+      description: Describe your use case or workflow.
+  - type: textarea
+    id: solution
+    attributes:
+      label: Proposed solution or behavior
+      description: How would you expect this feature to work?
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Additional context
+      description: Add any screenshots, links, or examples.

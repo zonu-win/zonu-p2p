@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Official Website
+    url: https://p2p.zonu.win/
+    about: Visit the official Zonu P2P homepage and download mirror.
+  - name: User Guide & Docs
+    url: https://p2p.zonu.win/guide
+    about: Complete guide explaining every tab, toggle, and button in Zonu P2P.
+  - name: Email Support & Security Reports
+    url: mailto:info@zonu.win
+    about: Contact Zonu.Win directly for support, licensing, or private security disclosures.

@@ -1,0 +1,60 @@
+name: Bug Report
+description: Report a bug or unexpected behavior in Zonu P2P
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for helping improve **Zonu P2P**! Please check the [User Guide](https://p2p.zonu.win/guide) before filing an issue. For security vulnerabilities, email **info@zonu.win** instead.
+  - type: input
+    id: version
+    attributes:
+      label: Zonu P2P Version
+      placeholder: "e.g., 1.0.0"
+    validations:
+      required: true
+  - type: dropdown
+    id: package
+    attributes:
+      label: Package Type
+      options:
+        - Windows Setup Installer (.exe)
+        - Windows MSI Installer (.msi)
+        - Portable Standalone (.exe)
+    validations:
+      required: true
+  - type: input
+    id: os
+    attributes:
+      label: Windows Version
+      placeholder: "e.g., Windows 11 24H2 (x64)"
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Describe the bug
+      description: A clear summary of what went wrong.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open Zonu P2P
+        2. Click '...'
+        3. See error
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+      description: What did you expect to happen?
+  - type: textarea
+    id: logs
+    attributes:
+      label: Screenshots or error details
+      description: Paste any error messages or attach screenshots (remove sensitive links or passwords first).

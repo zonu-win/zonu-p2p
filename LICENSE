@@ -1,0 +1,56 @@
+Zonu P2P Freeware End-User License Agreement (EULA)
+Copyright (c) 2026 Zonu.Win (Zonu Organisation). All rights reserved.
+
+Official Website: https://p2p.zonu.win/
+Support & Contact: info@zonu.win
+
+1. GRANT OF LICENSE
+Zonu.Win grants you a free, non-exclusive, worldwide, perpetual license to
+download, install, and use the official compiled binaries of Zonu P2P for both
+personal and commercial purposes at zero cost ($0).
+
+2. FREEWARE NOTICE (CLOSED-SOURCE)
+Zonu P2P is distributed as 100% freeware. This repository provides official
+release downloads, documentation, checksums, and issue tracking only. Source
+code is not included or licensed under this agreement.
+
+3. REDISTRIBUTION
+You may redistribute unmodified copies of the official Zonu P2P installers or
+portable executable provided that:
+  (a) the files remain completely unmodified and match the official SHA-256
+      checksums published in SHA256SUMS.txt and https://p2p.zonu.win/version.json;
+  (b) proper attribution to "Zonu P2P by Zonu.Win (https://p2p.zonu.win/)" is
+      included; and
+  (c) the software is not bundled with adware, malware, paid wrappers, or any
+      deceptive installer.
+
+4. RESTRICTIONS
+You may not:
+  (a) reverse engineer, decompile, disassemble, or attempt to derive the source
+      code of Zonu P2P, except to the extent permitted by applicable law;
+  (b) modify, patch, repackage, or remove publisher notices or copyright marks
+      from the software;
+  (c) sell, rent, lease, or sublicense Zonu P2P as a standalone commercial
+      product; or
+  (d) misrepresent modified or unofficial builds as official Zonu.Win releases.
+
+5. PRIVACY & LOCAL OPERATION
+Zonu P2P operates locally on your device with zero telemetry and zero background
+tracking. Files are served directly from your computer over your local network
+or a user-initiated tunnel without uploading them to Zonu.Win cloud servers.
+
+6. DISCLAIMER OF WARRANTY
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT.
+
+7. LIMITATION OF LIABILITY
+IN NO EVENT SHALL ZONU.WIN, ZONU ORGANISATION, OR ITS CONTRIBUTORS BE LIABLE
+FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT,
+TORT, OR OTHERWISE, ARISING FROM, OUT OF, OR IN CONNECTION WITH THE SOFTWARE
+OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+8. CONTACT
+For licensing inquiries, redistribution questions, or support:
+Email:   info@zonu.win
+Website: https://p2p.zonu.win/
