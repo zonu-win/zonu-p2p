@@ -7,16 +7,16 @@
 **Direct P2P file sharing, permanent decentralized links & live static website hosting straight from your PC.**
 
 [![Version](https://img.shields.io/badge/Version-v1.0.0-2563eb?style=for-the-badge)](https://github.com/zonu-win/zonu-p2p/releases)
-[![Platform](https://img.shields.io/badge/Windows-10%2F11%20x64-0284c7?style=for-the-badge&logo=windows&logoColor=white)](https://p2p.zonu.win/download)
+[![Platforms](https://img.shields.io/badge/Platforms-Windows%20%7C%20macOS%20%7C%20Linux%20%7C%20Android-0284c7?style=for-the-badge)](https://p2p.zonu.win/download)
 [![License](https://img.shields.io/badge/License-100%25%20Freeware-16a34a?style=for-the-badge)](./LICENSE)
 [![Engine](https://img.shields.io/badge/Built%20With-Rust%20%2B%20Tauri%20v2-ea580c?style=for-the-badge&logo=rust&logoColor=white)](./docs/ARCHITECTURE.md)
 [![Privacy](https://img.shields.io/badge/Telemetry-Zero%20Tracking-7c3aed?style=for-the-badge)](./SECURITY.md)
 
-[Official Website](https://p2p.zonu.win/) · [Downloads](https://p2p.zonu.win/download) · [Screenshots](#interface--screenshots) · [User Guide](./docs/USER_GUIDE.md) · [Architecture](./docs/ARCHITECTURE.md) · [FAQ](./docs/FAQ.md) · [GitHub Releases](https://github.com/zonu-win/zonu-p2p/releases) · [Report Issue](https://github.com/zonu-win/zonu-p2p/issues)
+[What Is Zonu P2P?](#what-is-zonu-p2p) · [Use Cases](#what-can-you-use-zonu-p2p-for) · [Downloads](#cross-platform-downloads--availability) · [Screenshots](#interface--screenshots) · [Architecture](#how-it-works) · [FAQ](#frequently-asked-questions) · [Official Website](https://p2p.zonu.win/)
 
 <br />
 
-<img src=".github/assets/banner.svg" alt="Zonu P2P — Instant Folder Sharing, Permanent Links & Live Web Test" width="100%" />
+<img src=".github/assets/banner.svg" alt="Zonu P2P — Cross-Platform Direct P2P File Sharing, Permanent Nostr Links & Live Website Hosting" width="100%" />
 
 </div>
 
@@ -27,9 +27,46 @@
 
 ---
 
-## Downloads & Edition Guide (Windows 10/11 x64)
+## What Is Zonu P2P?
 
-Download official, unmodified builds from the [Official Website](https://p2p.zonu.win/download) or [GitHub Releases](https://github.com/zonu-win/zonu-p2p/releases).
+**Zonu P2P** is a lightweight, privacy-first **direct P2P file sharing and live static website hosting desktop app** built with **Rust (Tokio + Axum)** and **Tauri v2** by **Zonu.Win (Zonu Organisation)**. Instead of uploading gigabytes of files to third-party cloud storage or paying monthly tunnel subscriptions, Zonu P2P turns your own computer into a fast, secure, self-hosted sharing hub in one click.
+
+Share any folder straight from your disk over **Local Wi-Fi (LAN)** for ultra-fast offline transfers, or publish it worldwide over encrypted **HTTPS** using a **Single Shared Cloudflare Tunnel**—no port forwarding, no account registration, and no file-size limits. With decentralized **Nostr-backed Permanent Links** (`https://p2p.zonu.win/#...`), clients and teammates can bookmark one fixed URL that stays valid even after tunnel restarts or IP changes.
+
+Designed as a **cross-platform ecosystem** for **Windows, macOS, Linux, and Android** (with Windows 10/11 `x64` available now and native macOS, Linux, and Android builds on the active release roadmap), Zonu P2P requires **zero installation for receivers**: anyone can open your shared files, stream media, upload deliverables, or preview live websites directly inside any modern web browser.
+
+---
+
+## What Can You Use Zonu P2P For?
+
+| Real-World Use Case | How Zonu P2P Helps |
+| --- | --- |
+| **Web Developers & Freelancers**<br /><sub>Live Client Website Previews</sub> | Host local `HTML/CSS/JS`, `React`, `Vite`, or `Next.js` static builds directly from disk with **SPA Routing Fallback**, **Clean URLs**, and **No-Cache Dev Mode**—share a clean live preview link with buyers without deploying to staging servers. |
+| **Video Editors, Photographers & Designers**<br /><sub>Zero-Limit Folder Delivery</sub> | Deliver multi-gigabyte raw media, project folders, or ZIP archives straight from your drive with zero cloud upload wait and built-in browser preview for video, audio, images, and PDFs. |
+| **Offices, Studios & Home Networks**<br /><sub>Gigabit Local Wi-Fi Transfers</sub> | Use the independent **Start Local Server** switch to transfer files across PCs, laptops, phones, and tablets over your local Wi-Fi/LAN—fast, private, and offline without using internet bandwidth. |
+| **Client Dropboxes & Submissions**<br /><sub>Upload-Only Mode</sub> | Turn on **Upload-Only Mode** to collect large files, assignments, or client assets via drag-and-drop while keeping all existing files in your folder completely hidden. |
+| **Digital Creators, Tutors & Agencies**<br /><sub>Gated & Paid File Access</sub> | Enable optional **Advanced User Mode** to issue **One-Time**, **Time-Based**, or **User-Based** expiring links, enforce logins & multi-device limits, and accept multi-currency payments with customizable checkout, Thank You, and 404 Expired pages. |
+| **Always-On Project Vaults**<br /><sub>Permanent Zero-Database Links</sub> | Save fixed **Permanent Links** with custom avatars, colors, passwords, and ON/OFF switches so clients always use the same URL—no cloud accounts or databases required. |
+
+> Explore step-by-step workflows for every scenario in [`docs/USE_CASES.md`](./docs/USE_CASES.md).
+
+---
+
+## Cross-Platform Downloads & Availability
+
+Download official, unmodified releases from the [Official Website](https://p2p.zonu.win/download) or [GitHub Releases](https://github.com/zonu-win/zonu-p2p/releases).
+
+### Supported Platforms
+
+| Platform | Status | Formats | Details |
+| --- | :---: | --- | --- |
+| **Windows 10/11 (`x64`)** | **Available (`v1.0.0`)** | Setup `.exe`, MSI `.msi`, Portable `.exe` | Official native desktop releases ready below. |
+| **macOS** *(Apple Silicon & Intel)* | **Planned** | Universal `.dmg` | Native macOS package on the active release roadmap. |
+| **Linux** *(`x64` / `ARM64`)* | **Planned** | `.AppImage`, `.deb`, `.rpm` | Native desktop packages for Ubuntu, Debian, Fedora, Arch & more. |
+| **Android** *(`ARM64`)* | **Planned** | `.apk` | Mobile companion app on the active release roadmap. |
+| **Web Receiver (All OSes)** | **Available Now** | Any Modern Browser | Recipients on Windows, macOS, Linux, Android & iOS need zero install. |
+
+### Windows `v1.0.0` Packages & SHA-256 Checksums
 
 | Edition | Filename | Best For | Size | SHA-256 Checksum |
 | --- | --- | --- | --- | --- |
@@ -241,7 +278,8 @@ flowchart LR
 
 | Specification | Details |
 | --- | --- |
-| **Operating System** | Windows 10 / Windows 11 (64-bit / `x86_64`) |
+| **Target Platforms** | Windows 10/11 `x64` (`v1.0.0` live) · macOS, Linux & Android (planned) |
+| **Web Receiver Compatibility** | Windows, macOS, Linux, Android & iOS (any modern browser, zero install) |
 | **Core Stack** | Rust (Tokio + Axum) + Tauri v2 + React + TypeScript + Tailwind CSS 4 |
 | **Build Optimization** | Native binary (`opt-level = "z"`, full LTO, stripped symbols) |
 | **Tunnel Engine** | Single globally cached `cloudflared` tunnel multiplexed across all modules |
@@ -317,6 +355,7 @@ Read all 12 detailed Q&As in [`docs/FAQ.md`](./docs/FAQ.md).
 
 | Document | Description |
 | --- | --- |
+| [`docs/USE_CASES.md`](./docs/USE_CASES.md) | Step-by-step real-world workflows (web preview, media delivery, LAN, dropbox, paid portals) |
 | [`docs/USER_GUIDE.md`](./docs/USER_GUIDE.md) | Complete 7-module reference & button guide |
 | [`docs/SCREENSHOTS.md`](./docs/SCREENSHOTS.md) | Full 12-screen visual walkthrough & option descriptions |
 | [`docs/ARCHITECTURE.md`](./docs/ARCHITECTURE.md) | Rust engine, shared tunnel multiplexing, Nostr links & security layers |
