@@ -1,36 +1,48 @@
 <div align="center">
 
+<img src=".github/assets/icon-512.png" alt="Zonu P2P Icon" width="96" height="96" />
+
 # Zonu P2P
 
-**Direct P2P file sharing & live static website hosting straight from your PC.**
+**Direct P2P file sharing, permanent decentralized links & live static website hosting straight from your PC.**
 
-[![Version](https://img.shields.io/badge/version-1.0.0-2563eb.svg)](https://github.com/zonu-win/zonu-p2p/releases)
-[![Platform](https://img.shields.io/badge/platform-Windows%2010%2F11%20x64-0284c7.svg)](https://p2p.zonu.win/download)
-[![License](https://img.shields.io/badge/license-100%25%20Freeware-16a34a.svg)](./LICENSE)
-[![Built With](https://img.shields.io/badge/built%20with-Rust%20%2B%20Tauri%20v2-ea580c.svg)](https://p2p.zonu.win/)
-[![Privacy](https://img.shields.io/badge/telemetry-Zero%20Tracking-7c3aed.svg)](./SECURITY.md)
+[![Version](https://img.shields.io/badge/Version-v1.0.0-2563eb?style=for-the-badge)](https://github.com/zonu-win/zonu-p2p/releases)
+[![Platform](https://img.shields.io/badge/Windows-10%2F11%20x64-0284c7?style=for-the-badge&logo=windows&logoColor=white)](https://p2p.zonu.win/download)
+[![License](https://img.shields.io/badge/License-100%25%20Freeware-16a34a?style=for-the-badge)](./LICENSE)
+[![Engine](https://img.shields.io/badge/Built%20With-Rust%20%2B%20Tauri%20v2-ea580c?style=for-the-badge&logo=rust&logoColor=white)](./docs/ARCHITECTURE.md)
+[![Privacy](https://img.shields.io/badge/Telemetry-Zero%20Tracking-7c3aed?style=for-the-badge)](./SECURITY.md)
 
-[Official Website](https://p2p.zonu.win/) · [Downloads](https://p2p.zonu.win/download) · [User Guide](https://p2p.zonu.win/guide) · [GitHub Releases](https://github.com/zonu-win/zonu-p2p/releases) · [Report Issue](https://github.com/zonu-win/zonu-p2p/issues)
+[Official Website](https://p2p.zonu.win/) · [Downloads](https://p2p.zonu.win/download) · [User Guide](./docs/USER_GUIDE.md) · [Architecture](./docs/ARCHITECTURE.md) · [FAQ](./docs/FAQ.md) · [GitHub Releases](https://github.com/zonu-win/zonu-p2p/releases) · [Report Issue](https://github.com/zonu-win/zonu-p2p/issues)
+
+<br />
+
+<img src=".github/assets/banner.svg" alt="Zonu P2P — Instant Folder Sharing, Permanent Links & Live Web Test" width="100%" />
 
 </div>
 
 ---
 
-> **Official Distribution Repository:** This repository hosts official **Zonu P2P** binary releases, documentation, SHA-256 checksums, and issue tracking only. Zonu P2P is **100% Freeware** (free for personal and commercial use, closed-source desktop application).
+> [!NOTE]
+> **Official Distribution Repository:** This repository hosts official **Zonu P2P** compiled releases, full documentation, SHA-256 verification checksums, and issue tracking only. **Zonu P2P** is **100% Freeware** — free forever for personal and commercial use, with **zero ads, zero telemetry, and zero cloud uploads**. Source code is closed and not distributed here.
 
-## Downloads (Windows 10/11 x64)
+---
 
-Download official builds from the [Official Website](https://p2p.zonu.win/download) or [GitHub Releases](https://github.com/zonu-win/zonu-p2p/releases):
+## Downloads & Edition Guide (Windows 10/11 x64)
 
-| Package | Filename | Size | SHA-256 |
-| --- | --- | --- | --- |
-| **Setup Installer (.exe)** | `zonu-p2p-setup.exe` | 2.91 MB (3,050,389 bytes) | `775385DF8BDF9EF1D1DEB86DDAD182794604A3C7E51AC2F1BB424075758CBF92` |
-| **MSI Installer (.msi)** | `zonu-p2p.msi` | 4.57 MB (4,796,416 bytes) | `5D88ACF39CAD4B5F1FFB6652230DE879E2226EFA3BDE63A2D6E1BA4E9374A1FE` |
-| **Portable Standalone (.exe)** | `zonu-p2p-portable.exe` | 7.44 MB (7,797,760 bytes) | `F50167BFC8783C720C62CC83F733FAE8A90FD84F68C2A3B97A36EB3C2168FDFC` |
+Download official, unmodified builds from the [Official Website](https://p2p.zonu.win/download) or [GitHub Releases](https://github.com/zonu-win/zonu-p2p/releases).
 
-### Verify Checksums (PowerShell)
+| Edition | Filename | Best For | Size | SHA-256 Checksum |
+| --- | --- | --- | --- | --- |
+| **Setup Installer (`.exe`)** | `zonu-p2p-setup.exe` | Everyday desktop use (Start Menu, clean uninstall, optional autostart) | 2.91 MB<br /><sub>3,050,389 bytes</sub> | `775385DF8BDF9EF1D1DEB86DDAD182794604A3C7E51AC2F1BB424075758CBF92` |
+| **MSI Installer (`.msi`)** | `zonu-p2p.msi` | Enterprise IT deployment & Group Policy management | 4.57 MB<br /><sub>4,796,416 bytes</sub> | `5D88ACF39CAD4B5F1FFB6652230DE879E2226EFA3BDE63A2D6E1BA4E9374A1FE` |
+| **Portable Standalone (`.exe`)** | `zonu-p2p-portable.exe` | USB drives & instant zero-install launch from any folder | 7.44 MB<br /><sub>7,797,760 bytes</sub> | `F50167BFC8783C720C62CC83F733FAE8A90FD84F68C2A3B97A36EB3C2168FDFC` |
 
-Compare your downloaded file against [`SHA256SUMS.txt`](./SHA256SUMS.txt) or [`https://p2p.zonu.win/version.json`](https://p2p.zonu.win/version.json):
+<details>
+<summary><b>Verify Binary Integrity (PowerShell SHA-256 Check)</b></summary>
+
+<br />
+
+Compare the output against [`SHA256SUMS.txt`](./SHA256SUMS.txt) or [`https://p2p.zonu.win/version.json`](https://p2p.zonu.win/version.json):
 
 ```powershell
 Get-FileHash .\zonu-p2p-setup.exe -Algorithm SHA256
@@ -38,33 +50,176 @@ Get-FileHash .\zonu-p2p.msi -Algorithm SHA256
 Get-FileHash .\zonu-p2p-portable.exe -Algorithm SHA256
 ```
 
-## Key Features
+</details>
 
-- **Direct P2P Folder Sharing** — Serve any local folder directly from your PC over Local Wi-Fi and one shared Cloudflare Tunnel with zero cloud uploads or storage limits.
-- **Independent Server & Tunnel Controls** — Start or stop the Local Server and public Tunnel separately for both file sharing and live website hosting.
-- **Permanent Nostr Links & Saved Links** — Save permanent shareable links with optional password protection, one-time links, time-limited links, user-based limits, pause/resume timers, and JSON export/import.
-- **Live Website Test & Saved Websites** — Host local static websites directly from disk for instant client previews, complete with cache clear, QR codes, permanent website links, and JSON export/import.
-- **Optional Advanced Access Control** — Toggleable Advanced Mode with User Management (per-link approval, always-approve, device limits, block/suspend), customizable Login/Registration Portal, Payment Methods & Checkout designer, Contact Form builder, Thank-You pages, and custom 404 Expired Link designer.
-- **Lightweight & Private** — Native Rust + Tauri v2 desktop app with System Tray background sharing, optional Start with Windows, built-in offline User Guide, and zero telemetry.
+---
+
+## Why Zonu P2P?
+
+| Capability | **Zonu P2P** | Cloud Storage (Drive / Dropbox) | Generic CLI Tunnels |
+| --- | :---: | :---: | :---: |
+| **Upload Wait / Storage Limit** | Zero — Direct from PC | Limited & slow uploads | Zero |
+| **Receiver App / Account Needed** | No — Any browser | Often required | No |
+| **Independent LAN & Public Tunnel Buttons** | Yes | No | Manual scripts |
+| **Single Shared Tunnel for Multiple Links** | Yes (multiplexed) | N/A | 1 process per link |
+| **Decentralized Permanent Links (No DB)** | Yes (Nostr relays) | Cloud links | Paid plans |
+| **Built-In Live Static Website Preview** | Yes (SPA / Clean URLs) | No | Manual server |
+| **Upload-Only Drop Mode** | Yes (auto-restores toggles) | Paid / complex | No |
+| **Optional Login, Payment & 404 Portal** | Yes (6 views) | No | No |
+| **Zero Telemetry & Zero Ads** | Yes | No | Varies |
+| **Cost** | **$0 Forever (Freeware)** | Freemium / Monthly | Freemium / Monthly |
+
+---
+
+## Complete Feature Overview (All 7 Modules)
+
+| Module | What It Does |
+| --- | --- |
+| **1. Connect & Share** | Pick any local folder and share over **Local Wi-Fi (LAN)** or worldwide **HTTPS** with independent **Start/Stop Local Server** and **Start/Stop Tunnel** buttons, Temporary & Permanent links, QR codes, and live network activity. |
+| **2. Saved Links** | Manage multiple permanent folder shares with custom names, colors, uploaded avatars, drag-and-drop card ordering, per-link Engine Settings & Password Lock (+ Admin Contact Note), ON/OFF switches, safe link regeneration, and **JSON Import/Export**. |
+| **3. Live Website Test & Saved Websites** | Serve local HTML/CSS/JS, React, Vite, or Next.js static builds as clean live buyer previews—no file manager UI exposed. Includes SPA Fallback, Clean URLs, No-Cache Dev Mode, Clear Cache, Temporary/Permanent links, QR codes, and **JSON Import/Export**. |
+| **4. Engine Settings & Browser File Manager** | Zero-install responsive web receiver with in-browser video/audio/image/PDF preview, ZIP folder downloads, drag-and-drop uploads, **Upload-Only Mode** (hides host files & restores prior toggles when turned off), Global Default Password, Custom Branding + Tagline, System Tray background sharing, and Start with Windows. |
+| **5. Optional Advanced User Mode** | Toggleable **Share Links** (One-Time, Time-Based with pause/resume timer, User-Based limits, Save Rule promotion), **User Control** (multi-device limits, per-link approval & All-Link VIP access), **Multi-Currency Payments** (USD, EUR, GBP, CNY, RUB, etc. + webhook auto-activation), and a **6-View Portal Designer** (Login, Registration, Payment Checkout, Contact Form, Thank You, 404 Expired Page) with Google sign-in config & custom API hooks. |
+| **6. Built-In About & Offline User Guide** | Full offline searchable User Guide, Privacy Policy, Freeware License Terms, Architecture overview, and Changelog inside the desktop app. |
+| **7. Security & Privacy** | Path-traversal sandboxing, hidden/system file filtering, per-link password/payment/approval isolation, explicit user-started tunnels, zero analytics, and verified SHA-256 releases. |
+
+---
+
+## How It Works
+
+```mermaid
+flowchart LR
+  subgraph PC["Your Windows PC (Zonu P2P v1.0.0)"]
+    F["Local Folders\n& Static Websites"]
+    R["Rust Engine\n(Tokio + Axum Router)"]
+    LAN["Local Server\n(Wi-Fi / LAN IP)"]
+    CF["Single Shared\ncloudflared Tunnel"]
+  end
+
+  N["Decentralized Nostr Relays\n(Permanent Link Index)"]
+  U1["LAN Devices\n(Phones / PCs / TVs)"]
+  U2["Worldwide Visitors\n(Any Browser)"]
+
+  F --> R
+  R --> LAN --> U1
+  R --> CF --> U2
+  R -. "Publishes Active URL" .-> N
+  U2 -. "Resolves p2p.zonu.win/#..." .-> N
+```
+
+> Deep dive into tunneling, Nostr resolution, and security isolation in [`docs/ARCHITECTURE.md`](./docs/ARCHITECTURE.md).
+
+---
+
+## Quick Start (3 Steps)
+
+### Share a Folder
+1. Open **Zonu P2P** → **Connect & Share** and pick any local folder.
+2. Click **Start Local Server** for instant Wi-Fi/LAN sharing, or **Start Tunnel** for a worldwide HTTPS link.
+3. Copy the link or scan the **QR Code** from any phone or browser—switch to **Permanent** anytime to save it to **Saved Links**.
+
+### Preview a Local Website Live
+1. Open **Live Website Test** and choose your static build folder (`dist/`, `out/`, or any HTML/CSS/JS folder).
+2. Enable **SPA Fallback** / **Clean URLs** / **No-Cache Dev Mode** as needed.
+3. Click **Start Local Server** or **Start Tunnel** and send your client the clean live preview link.
+
+---
+
+## System Requirements & Technical Specs
+
+| Specification | Details |
+| --- | --- |
+| **Operating System** | Windows 10 / Windows 11 (64-bit / `x86_64`) |
+| **Core Stack** | Rust (Tokio + Axum) + Tauri v2 + React + TypeScript + Tailwind CSS 4 |
+| **Build Optimization** | Native binary (`opt-level = "z"`, full LTO, stripped symbols) |
+| **Tunnel Engine** | Single globally cached `cloudflared` tunnel multiplexed across all modules |
+| **Permanent Link Index** | Decentralized Nostr relays (`damus.io`, `nos.lol`, `primal.net`, `nostr.band`) |
+| **Cloud Storage Required** | None (0 bytes uploaded to Zonu.Win servers) |
+| **Telemetry / Analytics** | None (0 tracking requests) |
+| **Publisher** | Zonu.Win (Zonu Organisation) |
+
+---
 
 ## Platform Roadmap
 
 | Platform | Status | Formats |
-| --- | --- | --- |
-| **Windows 10/11 (x64)** | Available (`v1.0.0`) | Setup `.exe`, `.msi`, Portable `.exe` |
+| --- | :---: | --- |
+| **Windows 10/11 (`x64`)** | Available (`v1.0.0`) | Setup `.exe`, MSI `.msi`, Portable `.exe` |
 | **macOS** | Planned | Universal `.dmg` |
 | **Linux** | Planned | `.AppImage`, `.deb`, `.rpm` |
 | **Android** | Planned | `.apk` |
 
-Recipients on **macOS, Linux, iOS, and Android** can already access shared files and websites right away using the built-in browser-based Web Receiver—no app installation required.
+Visitors on **macOS, Linux, iOS, and Android** can already browse, preview, download, upload, and test live websites through any web browser—no installation required.
 
-## Support & Contact
+---
 
-- **Documentation:** [https://p2p.zonu.win/guide](https://p2p.zonu.win/guide)
-- **Bug Reports & Feature Requests:** [GitHub Issues](https://github.com/zonu-win/zonu-p2p/issues)
-- **Email & Security Reports:** [info@zonu.win](mailto:info@zonu.win)
-- **Publisher:** Zonu.Win (Zonu Organisation)
+## Frequently Asked Questions
 
-## License
+<details>
+<summary><b>Is Zonu P2P free? Is it open source?</b></summary>
 
-Zonu P2P is distributed as **100% Freeware** — free for personal and commercial use. See [`LICENSE`](./LICENSE) for full terms.
+Yes, **100% Freeware** — free forever for personal and commercial use with zero ads or subscriptions. The desktop software is **closed-source**; this repository publishes official compiled releases, docs, checksums, and issue tracking only.
+
+</details>
+
+<details>
+<summary><b>Do receivers need to install Zonu P2P or sign up?</b></summary>
+
+No. Anyone with your link can open it straight in a desktop or mobile browser (Windows, macOS, Linux, Android, iOS).
+
+</details>
+
+<details>
+<summary><b>Does stopping the Tunnel stop my Local Wi-Fi share?</b></summary>
+
+No. **Start/Stop Local Server** and **Start/Stop Tunnel** are completely independent. Stopping the Tunnel closes public internet access immediately while your Local Wi-Fi/LAN share stays active.
+
+</details>
+
+<details>
+<summary><b>Can I run multiple folders and live websites at the same time?</b></summary>
+
+Yes. All modules—Main Sharing, Saved Links, Live Website Test, Saved Websites, and Advanced Share Links—share **one multiplexed Cloudflare Tunnel** with zero port conflicts.
+
+</details>
+
+<details>
+<summary><b>Are payments and approvals isolated per link?</b></summary>
+
+Yes. Paying for or receiving approval on Link A never unlocks Link B unless an admin explicitly enables **All-Link VIP** for that user in **User Control**.
+
+</details>
+
+<details>
+<summary><b>Where can I report a bug or security vulnerability?</b></summary>
+
+For general bugs or feature ideas, open a [GitHub Issue](https://github.com/zonu-win/zonu-p2p/issues). For security vulnerabilities, please email **[info@zonu.win](mailto:info@zonu.win)** privately (see [`SECURITY.md`](./SECURITY.md)).
+
+</details>
+
+Read all 12 detailed Q&As in [`docs/FAQ.md`](./docs/FAQ.md).
+
+---
+
+## Documentation Hub
+
+| Document | Description |
+| --- | --- |
+| [`docs/USER_GUIDE.md`](./docs/USER_GUIDE.md) | Complete 7-module reference & button guide |
+| [`docs/ARCHITECTURE.md`](./docs/ARCHITECTURE.md) | Rust engine, shared tunnel multiplexing, Nostr links & security layers |
+| [`docs/FAQ.md`](./docs/FAQ.md) | 12 detailed answers on features, licensing, safety & verification |
+| [`CHANGELOG.md`](./CHANGELOG.md) | Release history and `v1.0.0` highlights |
+| [`SECURITY.md`](./SECURITY.md) | Vulnerability reporting & SHA-256 verification policy |
+| [`SHA256SUMS.txt`](./SHA256SUMS.txt) | Official cryptographic checksums for all Windows `v1.0.0` binaries |
+| [`LICENSE`](./LICENSE) | 100% Freeware End-User License Agreement (EULA) |
+
+---
+
+<div align="center">
+
+**Published by [Zonu.Win](https://p2p.zonu.win/) (Zonu Organisation)**  
+Support & Security: [info@zonu.win](mailto:info@zonu.win) · Official Web Guide: [https://p2p.zonu.win/guide](https://p2p.zonu.win/guide)
+
+<sub>© 2026 Zonu.Win (Zonu Organisation). All rights reserved.</sub>
+
+</div>
