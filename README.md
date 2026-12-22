@@ -12,7 +12,7 @@
 [![Engine](https://img.shields.io/badge/Built%20With-Rust%20%2B%20Tauri%20v2-ea580c?style=for-the-badge&logo=rust&logoColor=white)](./docs/ARCHITECTURE.md)
 [![Privacy](https://img.shields.io/badge/Telemetry-Zero%20Tracking-7c3aed?style=for-the-badge)](./SECURITY.md)
 
-[Official Website](https://p2p.zonu.win/) · [Downloads](https://p2p.zonu.win/download) · [User Guide](./docs/USER_GUIDE.md) · [Architecture](./docs/ARCHITECTURE.md) · [FAQ](./docs/FAQ.md) · [GitHub Releases](https://github.com/zonu-win/zonu-p2p/releases) · [Report Issue](https://github.com/zonu-win/zonu-p2p/issues)
+[Official Website](https://p2p.zonu.win/) · [Downloads](https://p2p.zonu.win/download) · [Screenshots](#interface--screenshots) · [User Guide](./docs/USER_GUIDE.md) · [Architecture](./docs/ARCHITECTURE.md) · [FAQ](./docs/FAQ.md) · [GitHub Releases](https://github.com/zonu-win/zonu-p2p/releases) · [Report Issue](https://github.com/zonu-win/zonu-p2p/issues)
 
 <br />
 
@@ -51,6 +51,118 @@ Get-FileHash .\zonu-p2p-portable.exe -Algorithm SHA256
 ```
 
 </details>
+
+---
+
+## Interface & Screenshots
+
+Explore the real **Zonu P2P v1.0.0** desktop interface — click any image to zoom, or open the [full 12-screen walkthrough (`docs/SCREENSHOTS.md`)](./docs/SCREENSHOTS.md).
+
+### Connect & Share — Light & Dark Mode
+
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <img src=".github/assets/screenshots/01-connect-and-share-light.png" alt="Connect & Share — Light Mode" /><br />
+      <sub><b>Light Mode</b> — Shared Folder, Advanced User toggle, independent <code>Stop Local Server</code> / <code>Stop Tunnel</code>, Worldwide &amp; LAN links, and Live Network Flow.</sub>
+    </td>
+    <td width="50%" align="center">
+      <img src=".github/assets/screenshots/02-connect-and-share-dark.png" alt="Connect & Share — Dark Mode & Compact Sidebar" /><br />
+      <sub><b>Dark Mode &amp; Compact Sidebar</b> — High-contrast theme with collapsible icon-only navigation rail, Nostr relay sync badge, QR codes, and real-time status bar.</sub>
+    </td>
+  </tr>
+</table>
+
+### Live Website Test & Payment Login Portal
+
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <img src=".github/assets/screenshots/05-live-website-test.png" alt="Live Website Test" /><br />
+      <sub><b>Live Website Test</b> — Auto-detects Vite/React/SPA builds, independent LAN/Tunnel controls, <code>No-Cache Dev Mode</code>, <code>SPA Routing Fallback</code>, <code>Clean URLs</code>, and Live Request Monitor.</sub>
+    </td>
+    <td width="50%" align="center">
+      <img src=".github/assets/screenshots/10-payment-login-portal.png" alt="Payment Login Portal Designer" /><br />
+      <sub><b>Payment Login Portal Designer</b> — 6-step unified flow (<code>Login → Payment → API Verify → Auto-Activate → Thank You → 404</code>) with 10 distinct layout templates and Google/API integration.</sub>
+    </td>
+  </tr>
+</table>
+
+### Explore All 12 Screens
+
+<details>
+<summary><b>Saved Links &amp; Per-Link Editor (2 screens)</b></summary>
+
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <img src=".github/assets/screenshots/03-saved-links.png" alt="Saved Links" /><br />
+      <sub><b>Saved Links</b> — Manage multiple permanent URLs with ON/OFF toggles, drag-and-drop ordering, custom colors, QR/Share/Copy actions, and JSON <code>Import</code>/<code>Export</code>.</sub>
+    </td>
+    <td width="50%" align="center">
+      <img src=".github/assets/screenshots/04-edit-saved-link.png" alt="Edit Saved Link Modal" /><br />
+      <sub><b>Edit Saved Link</b> — Upload custom photo/color badge, regenerate unique link, set <code>No Password / Global / Custom / Login</code>, optional expiry timer, and per-link rules.</sub>
+    </td>
+  </tr>
+</table>
+
+</details>
+
+<details>
+<summary><b>Saved Websites &amp; Dynamic Share Links (2 screens)</b></summary>
+
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <img src=".github/assets/screenshots/06-saved-websites.png" alt="Saved Websites" /><br />
+      <sub><b>Saved Websites</b> — Permanent client preview sites with fixed URLs, ON/OFF switches, QR codes, quick browser launch, and JSON <code>Import</code>/<code>Export</code>.</sub>
+    </td>
+    <td width="50%" align="center">
+      <img src=".github/assets/screenshots/07-share-links.png" alt="Share Links" /><br />
+      <sub><b>Share Links (Advanced Mode)</b> — Create <code>One-Time</code>, <code>Time-Based</code>, and <code>User-Based</code> links with live countdowns, pause/resume switches, and auto-deletion on expiry.</sub>
+    </td>
+  </tr>
+</table>
+
+</details>
+
+<details>
+<summary><b>Users &amp; Access Control + Payments &amp; Gateways (2 screens)</b></summary>
+
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <img src=".github/assets/screenshots/08-users-and-access.png" alt="Users & Access Control" /><br />
+      <sub><b>Users &amp; Access</b> — Track Live Online, Active, Pending, Paid, Suspended &amp; Blocked users with per-link breakdown cards, <code>+ Add User</code>, and JSON <code>Import</code>/<code>Export</code>.</sub>
+    </td>
+    <td width="50%" align="center">
+      <img src=".github/assets/screenshots/09-payments-and-gateways.png" alt="Payments & Gateways" /><br />
+      <sub><b>Payments &amp; Gateways</b> — 17 built-in methods (Mobile Banking, Bank, Cards/Global, Crypto/USDT), custom logo uploads (PNG/JPG/SVG/WebP), search, and JSON backup.</sub>
+    </td>
+  </tr>
+</table>
+
+</details>
+
+<details>
+<summary><b>Engine Settings &amp; About / Runtime Specs (2 screens)</b></summary>
+
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <img src=".github/assets/screenshots/11-engine-settings.png" alt="Engine & Settings" /><br />
+      <sub><b>Engine &amp; Settings</b> — Live browser portal permissions applied without restarting, including <code>Upload-Only Mode</code>, delete protection, preview, ZIP &amp; non-ZIP folder downloads.</sub>
+    </td>
+    <td width="50%" align="center">
+      <img src=".github/assets/screenshots/12-about-and-specs.png" alt="About & Updates" /><br />
+      <sub><b>About &amp; Updates</b> — Offline docs, privacy/terms, live runtime diagnostics (cached Cloudflare engine, port status, zero logging), <code>Export Info (.txt)</code>, and support links.</sub>
+    </td>
+  </tr>
+</table>
+
+</details>
+
+<p align="center"><a href="./docs/SCREENSHOTS.md"><b>View Full 12-Screen Walkthrough &amp; Option Descriptions →</b></a></p>
 
 ---
 
@@ -206,6 +318,7 @@ Read all 12 detailed Q&As in [`docs/FAQ.md`](./docs/FAQ.md).
 | Document | Description |
 | --- | --- |
 | [`docs/USER_GUIDE.md`](./docs/USER_GUIDE.md) | Complete 7-module reference & button guide |
+| [`docs/SCREENSHOTS.md`](./docs/SCREENSHOTS.md) | Full 12-screen visual walkthrough & option descriptions |
 | [`docs/ARCHITECTURE.md`](./docs/ARCHITECTURE.md) | Rust engine, shared tunnel multiplexing, Nostr links & security layers |
 | [`docs/FAQ.md`](./docs/FAQ.md) | 12 detailed answers on features, licensing, safety & verification |
 | [`CHANGELOG.md`](./CHANGELOG.md) | Release history and `v1.0.0` highlights |
