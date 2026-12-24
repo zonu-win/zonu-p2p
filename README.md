@@ -93,7 +93,7 @@ Get-FileHash .\zonu-p2p-portable.exe -Algorithm SHA256
 
 ## Interface & Screenshots
 
-Explore the real **Zonu P2P v1.0.0** desktop interface — click any image to zoom, or open the [full 12-screen walkthrough (`docs/SCREENSHOTS.md`)](./docs/SCREENSHOTS.md).
+Explore the real **Zonu P2P v1.0.0** desktop & Web File Manager interface — click any image to zoom, or open the [full 16-screen walkthrough (`docs/SCREENSHOTS.md`)](./docs/SCREENSHOTS.md).
 
 ### Connect & Share — Light & Dark Mode
 
