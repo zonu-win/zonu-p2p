@@ -125,7 +125,40 @@ Explore the real **Zonu P2P v1.0.0** desktop interface — click any image to zo
   </tr>
 </table>
 
-### Explore All 12 Screens
+### Built-In Web File Manager (Zero-Install Receiver Portal)
+
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <img src=".github/assets/screenshots/13-web-file-manager-overview.png" alt="Web File Manager — Light Mode & Folder Actions" /><br />
+      <sub><b>Web File Manager (Light Mode)</b> — Zero-install browser portal with smart category filters (<code>All Files</code>, <code>Folders</code>, <code>Photos</code>, <code>Videos</code>, <code>Audio</code>, <code>Documents</code>, <code>Archives</code>, <code>Code</code>), Drag &amp; Drop multi-file streaming upload, <code>New Folder</code>, one-click <code>ZIP</code> download, and <code>Session Cache Active</code> indicator.</sub>
+    </td>
+    <td width="50%" align="center">
+      <img src=".github/assets/screenshots/16-web-file-manager-photos-dark.png" alt="Web File Manager — Dark Mode Photo Gallery" /><br />
+      <sub><b>Web File Manager (Dark Mode &amp; Photo Grid)</b> — High-contrast dark theme with responsive visual thumbnail gallery, instant category filtering, lightbox quick preview, format &amp; size badges, and direct full-speed downloads on any desktop or mobile browser.</sub>
+    </td>
+  </tr>
+</table>
+
+### Explore All 16 Screens
+
+<details>
+<summary><b>Built-In Web File Manager — List View &amp; Audio Grid (2 more screens)</b></summary>
+
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <img src=".github/assets/screenshots/14-web-file-manager-list-view.png" alt="Web File Manager — List View with Thumbnails & Preview" /><br />
+      <sub><b>File List View with Thumbnails</b> — Clean tabular view with live media thumbnails, timestamps, exact file sizes, instant inline <code>Preview</code>, and direct <code>Download</code> buttons alongside search and List/Grid view switching.</sub>
+    </td>
+    <td width="50%" align="center">
+      <img src=".github/assets/screenshots/15-web-file-manager-audio-grid.png" alt="Web File Manager — Audio Category Grid View" /><br />
+      <sub><b>Audio Category &amp; Card Grid View</b> — Smart category filtering isolates audio files (<code>M4A</code>, <code>MP3</code>, <code>WAV</code>, <code>OGG</code>) into clean cards with one-tap inline playback preview and direct download controls.</sub>
+    </td>
+  </tr>
+</table>
+
+</details>
 
 <details>
 <summary><b>Saved Links &amp; Per-Link Editor (2 screens)</b></summary>
@@ -199,7 +232,7 @@ Explore the real **Zonu P2P v1.0.0** desktop interface — click any image to zo
 
 </details>
 
-<p align="center"><a href="./docs/SCREENSHOTS.md"><b>View Full 12-Screen Walkthrough &amp; Option Descriptions →</b></a></p>
+<p align="center"><a href="./docs/SCREENSHOTS.md"><b>View Full 16-Screen Walkthrough &amp; Option Descriptions →</b></a></p>
 
 ---
 
@@ -357,7 +390,7 @@ Read all 12 detailed Q&As in [`docs/FAQ.md`](./docs/FAQ.md).
 | --- | --- |
 | [`docs/USE_CASES.md`](./docs/USE_CASES.md) | Step-by-step real-world workflows (web preview, media delivery, LAN, dropbox, paid portals) |
 | [`docs/USER_GUIDE.md`](./docs/USER_GUIDE.md) | Complete 7-module reference & button guide |
-| [`docs/SCREENSHOTS.md`](./docs/SCREENSHOTS.md) | Full 12-screen visual walkthrough & option descriptions |
+| [`docs/SCREENSHOTS.md`](./docs/SCREENSHOTS.md) | Full 16-screen visual walkthrough & option descriptions (Desktop App + Web File Manager) |
 | [`docs/ARCHITECTURE.md`](./docs/ARCHITECTURE.md) | Rust engine, shared tunnel multiplexing, Nostr links & security layers |
 | [`docs/FAQ.md`](./docs/FAQ.md) | 12 detailed answers on features, licensing, safety & verification |
 | [`CHANGELOG.md`](./CHANGELOG.md) | Release history and `v1.0.0` highlights |

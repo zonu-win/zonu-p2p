@@ -1,6 +1,6 @@
 # Zonu P2P Visual Walkthrough & Screenshots
 
-A complete screen-by-screen tour of **Zonu P2P v1.0.0** — covering file sharing, permanent links, live website hosting, optional Advanced User Mode, payments, portal design, engine settings, and runtime diagnostics.
+A complete 16-screen tour of **Zonu P2P v1.0.0** — covering the Windows desktop host app (file sharing, permanent links, live website hosting, optional Advanced User Mode, payments, portal design, engine settings, runtime diagnostics) and the **Built-In Web File Manager** that receivers open in any browser with zero installation.
 
 ---
 
@@ -134,6 +134,47 @@ A complete screen-by-screen tour of **Zonu P2P v1.0.0** — covering file sharin
 - **Offline Documentation Suite** — Built-in **`About & Info`**, **`User Guide & Docs`**, **`Architecture`**, **`Privacy Policy`**, and **`Terms & Conditions`**.
 - **Live App & Runtime Specifications** — Shows exact app version & edition, cached Cloudflare Tunnel Engine size (`53.4 MB`), current shared folder, live port/IP status, zero-logging privacy indicator, and `Tauri 2 · Rust (Axum + Tokio)` runtime stack.
 - **Diagnostics & Support** — One-click **`Export Info (.txt)`**, **`Copy to Clipboard`**, official website links (`p2p.zonu.win`, `info@zonu.win`), and optional community **`Donate & Support Project`** button.
+
+---
+
+## 13. Web File Manager — Overview, Drag & Drop Upload & Folder ZIP (Light Mode)
+
+![Web File Manager — Light Mode Overview](../.github/assets/screenshots/13-web-file-manager-overview.png)
+
+- **Zero-Install Receiver Portal** — Opens directly in any desktop or mobile browser (Windows, macOS, Linux, Android, iOS) with a live `LIVE` status badge and host `Sharing Device` indicator.
+- **Smart Category Sidebar** — Automatically classifies shared content with live item counts across **`All Files`**, **`Folders`**, **`Photos`**, **`Videos`**, **`Audio`**, **`Documents`**, **`Archives`**, **`Code`**, and **`Others`**.
+- **Top Action Bar** — Instant filename/folder search (`Search files or folders...`), **List / Grid View** switcher, **`New Folder`** creator, **`Upload`** button, **Light / Dark Theme** toggle, and custom **Admin Profile** badge.
+- **Direct Streaming Upload Zone** — Collapsible **`Drag & Drop files here or click to upload`** panel streams multi-file uploads straight to the host folder with zero cloud intermediary.
+- **Folder Actions & Session Cache** — Every folder row provides **`Open`**, **`Files`** (direct folder download without ZIP), and **`ZIP`** (on-the-fly streaming ZIP archive), alongside a live **`Session Cache Active`** indicator that auto-purges when the share stops.
+
+---
+
+## 14. Web File Manager — List View with Thumbnails, Preview & Direct Download
+
+![Web File Manager — List View](../.github/assets/screenshots/14-web-file-manager-list-view.png)
+
+- **Rich Tabular File Rows** — Displays crisp inline image thumbnails, full filenames, modification timestamps, and exact file sizes (`MB` / `KB`).
+- **One-Click `Preview` & `Download`** — Visitors can inspect images, PDFs, text/code files, or stream videos/audio inline via **`Preview`**, or save the original file at full speed via **`Download`** (automatically hidden/protected when the host disables downloads in Protected View).
+- **Live Permission Sync** — Respects host toggles (`Allow file preview`, `Allow file downloads`, `Allow file uploads`, `Allow file deletion`, and `Upload-Only Mode`) immediately without reloading.
+
+---
+
+## 15. Web File Manager — Audio Category & Card Grid View
+
+![Web File Manager — Audio Category Grid](../.github/assets/screenshots/15-web-file-manager-audio-grid.png)
+
+- **Focused Media Filtering** — Selecting **`Audio`** in the sidebar instantly filters the directory to audio tracks (e.g., `M4A`, `MP3`, `WAV`, `OGG`) and shows the live filtered counter (`0 folders · 2 files`).
+- **Card Grid Layout & Inline Player** — Clean card layout displaying format labels, exact file sizes, a quick-preview eye button that launches the built-in touch-friendly audio player, and a full-width **`Download`** button.
+- **Full Unicode & International Filename Support** — Cleanly renders multilingual filenames (including Bengali, CJK, Cyrillic, and Latin scripts) without garbled characters.
+
+---
+
+## 16. Web File Manager — Dark Mode & Photo Gallery Grid
+
+![Web File Manager — Dark Mode Photo Gallery](../.github/assets/screenshots/16-web-file-manager-photos-dark.png)
+
+- **High-Contrast Dark Mode** — One-click theme toggle switches the entire Web File Manager (sidebar, upload dropzone, search bar, cards, and media viewers) to a comfortable dark palette.
+- **Visual Photo Gallery Grid** — Selecting **`Photos`** in Grid View transforms the portal into a responsive high-resolution thumbnail gallery (`PNG`, `JPG`, `WebP`, `GIF`, `SVG`), complete with quick-preview lightbox icons, format/size metadata, and instant **`Download`** buttons.
 
 ---
 
