@@ -1,6 +1,6 @@
 # Zonu P2P Visual Walkthrough & Screenshots
 
-A complete 21-screen tour of **Zonu P2P v1.0.0** — covering the Windows desktop host app (file sharing, permanent links, live website hosting, Live Broadcast & Remote Camera Studio, optional Advanced User Mode, payments, portal design, engine settings, runtime diagnostics) and the **Built-In Web File Manager** that receivers open in any browser with zero installation.
+A complete 22-screen tour of **Zonu P2P v1.0.0** — covering the Windows desktop host app (file sharing, permanent links, live website hosting, Live Broadcast & Remote Camera Studio, optional Advanced User Mode, payments, portal design, engine settings, runtime diagnostics), the **Mobile Camera Studio**, and the **Built-In Web File Manager** that receivers open in any browser with zero installation.
 
 ---
 
@@ -224,6 +224,18 @@ A complete 21-screen tour of **Zonu P2P v1.0.0** — covering the Windows deskto
 - **Permanent Multi-Camera Channels** — Create persistent broadcast channels via **`+ New Permanent Broadcast`** or back up/migrate configurations with JSON **`Import` / `Export`**.
 - **Smart Filter Tabs** — Filter channels across **`All`**, **`Online`**, **`Offline`**, **`Protected`**, and **`Custom Rules`**.
 - **Per-Channel Controls** — Each card displays branded **`p2p.zonu.win/#...`** Camera & Audience links with individual Copy/QR/Share/Open buttons, **`Open Camera`**, **Edit**, **Delete** (with confirmation), and an instant **ON/OFF** switch.
+
+---
+
+## 22. Mobile Camera Studio (Zero-Install Phone Browser UI)
+
+<p align="center">
+  <img src="../.github/assets/screenshots/22-mobile-camera-studio.jpg" alt="Mobile Camera Studio — Phone Browser UI" width="320" />
+</p>
+
+- **Native-Style Mobile Camera HUD** — Opens directly in any mobile browser (Android / iOS) with zero app install and PWA install support, featuring a clean top bar with **`LIVE`** status badge, live session timer, viewer counter, **Flash/Torch**, **Mic**, **Fullscreen / Clean HUD Mode**, and **Settings** controls.
+- **Phone-Controlled Security (`LIVE MODE` vs `PC CONTROL`)** — Switch between **`LIVE MODE`** (keeps PC remote controls locked and saves local recordings on the phone) and **`PC CONTROL`** (grants the host PC remote photo/video capture) directly from the phone—remote devices can never override this toggle.
+- **Full Shooting Controls** — Smooth **`1.0x` Zoom** slider, instant front/rear **Camera Flip**, dedicated **Photo Shutter** and **Video Record** buttons, and battery-optimized streaming.
 
 ---
 

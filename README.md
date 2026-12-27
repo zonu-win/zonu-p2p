@@ -94,7 +94,7 @@ Get-FileHash .\zonu-p2p-portable.exe -Algorithm SHA256
 
 ## Interface & Screenshots
 
-Explore the real **Zonu P2P v1.0.0** desktop, Live Broadcast Studio & Web File Manager interface — click any image to zoom, or open the [full 21-screen walkthrough (`docs/SCREENSHOTS.md`)](./docs/SCREENSHOTS.md).
+Explore the real **Zonu P2P v1.0.0** desktop, Live Broadcast Studio, Mobile Camera Studio & Web File Manager interface — click any image to zoom, or open the [full 22-screen walkthrough (`docs/SCREENSHOTS.md`)](./docs/SCREENSHOTS.md).
 
 ### Connect & Share — Light & Dark Mode
 
@@ -156,10 +156,10 @@ Explore the real **Zonu P2P v1.0.0** desktop, Live Broadcast Studio & Web File M
   </tr>
 </table>
 
-### Explore All 21 Screens
+### Explore All 22 Screens
 
 <details>
-<summary><b>Live Broadcast — Phone Live Mode, Captures Gallery &amp; Saved Broadcasts (3 more screens)</b></summary>
+<summary><b>Live Broadcast — Mobile Camera Studio, Phone Live Mode, Captures Gallery &amp; Saved Broadcasts (4 more screens)</b></summary>
 
 <table>
   <tr>
@@ -173,9 +173,13 @@ Explore the real **Zonu P2P v1.0.0** desktop, Live Broadcast Studio & Web File M
     </td>
   </tr>
   <tr>
-    <td colspan="2" align="center">
-      <img src=".github/assets/screenshots/21-saved-broadcasts.png" alt="Saved Broadcasts" width="70%" /><br />
+    <td width="50%" align="center">
+      <img src=".github/assets/screenshots/21-saved-broadcasts.png" alt="Saved Broadcasts" /><br />
       <sub><b>Saved Broadcasts</b> — Manage permanent multi-camera channels with filter tabs (<code>All</code>, <code>Online</code>, <code>Offline</code>, <code>Protected</code>, <code>Custom Rules</code>), branded <code>p2p.zonu.win/#...</code> Camera &amp; Viewer links, ON/OFF switches, and JSON <code>Import</code>/<code>Export</code>.</sub>
+    </td>
+    <td width="50%" align="center">
+      <img src=".github/assets/screenshots/22-mobile-camera-studio.jpg" alt="Mobile Camera Studio — Phone Browser UI" width="220" /><br />
+      <sub><b>Mobile Camera Studio (Phone Browser UI)</b> — Zero-install native-style mobile camera HUD with <code>LIVE</code> timer, viewer count, flash/mic/fullscreen/settings toggles, zoom slider, and phone-locked <code>LIVE MODE</code> / <code>PC CONTROL</code> switcher.</sub>
     </td>
   </tr>
 </table>
@@ -272,7 +276,7 @@ Explore the real **Zonu P2P v1.0.0** desktop, Live Broadcast Studio & Web File M
 
 </details>
 
-<p align="center"><a href="./docs/SCREENSHOTS.md"><b>View Full 21-Screen Walkthrough &amp; Option Descriptions →</b></a></p>
+<p align="center"><a href="./docs/SCREENSHOTS.md"><b>View Full 22-Screen Walkthrough &amp; Option Descriptions →</b></a></p>
 
 ---
 
@@ -433,7 +437,7 @@ Read all 13 detailed Q&As in [`docs/FAQ.md`](./docs/FAQ.md).
 | --- | --- |
 | [`docs/USE_CASES.md`](./docs/USE_CASES.md) | Step-by-step real-world workflows (web preview, media delivery, LAN, dropbox, paid portals, live broadcast) |
 | [`docs/USER_GUIDE.md`](./docs/USER_GUIDE.md) | Complete 8-module reference & button guide |
-| [`docs/SCREENSHOTS.md`](./docs/SCREENSHOTS.md) | Full 21-screen visual walkthrough & option descriptions (Desktop App, Live Broadcast Studio & Web File Manager) |
+| [`docs/SCREENSHOTS.md`](./docs/SCREENSHOTS.md) | Full 22-screen visual walkthrough & option descriptions (Desktop App, Live Broadcast Studio, Mobile Camera Studio & Web File Manager) |
 | [`docs/ARCHITECTURE.md`](./docs/ARCHITECTURE.md) | Rust engine, shared tunnel multiplexing, 8 Nostr relays & security layers |
 | [`docs/FAQ.md`](./docs/FAQ.md) | 13 detailed answers on features, live broadcast, licensing, safety & verification |
 | [`CHANGELOG.md`](./CHANGELOG.md) | Release history and `v1.0.0` highlights |
