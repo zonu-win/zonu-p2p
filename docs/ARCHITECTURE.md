@@ -47,20 +47,25 @@ Rather than spawning a separate `cloudflared` process for every shared folder or
 - **Saved Links** (multiple permanent folder shares)
 - **Live Website Test** (active static build preview)
 - **Saved Websites** (multiple permanent website previews)
+- **Live Broadcast & Saved Broadcasts** (multi-camera WebRTC + WebSocket relay streaming & audience viewing)
 - **Advanced Share Links** (one-time, time-based, and user-based links)
 
 All modules share that single tunnel simultaneously without port collisions, duplicate processes, or extra memory overhead. The `cloudflared` binary is downloaded once into a local cache and reused across sessions.
 
-### 3. Decentralized Permanent Links (Nostr Relays)
-Temporary links change whenever a tunnel restarts. **Permanent Links** solve this without central servers or user accounts:
+### 3. Decentralized Permanent & Branded Short Links (8 Nostr Relays, Zero Workers)
+Temporary links change whenever a tunnel restarts. **Branded `#` Short Links & Permanent Links** solve this without central databases, user accounts, or serverless Workers:
 
-- Format: `https://p2p.zonu.win/#<10-or-64-hex>`
-- When you start a tunnel or toggle a Saved Link / Saved Website live, Zonu P2P signs and publishes the active encrypted tunnel URL to decentralized public Nostr relays:
+- Branded hash formats: `https://p2p.zonu.win/#s/<14-hex>` (Folder Share), `#w/<14-hex>` (Website), `#c/<14-hex>` (Camera Broadcast), `#v/<14-hex>` (Audience View), plus full 64-character cryptographic permanent keys.
+- When you start a tunnel or toggle a Saved Link, Saved Website, or Saved Broadcast live, Zonu P2P signs and publishes the active encrypted tunnel endpoint to **8 decentralized public Nostr relays**:
   - `wss://relay.damus.io`
   - `wss://nos.lol`
   - `wss://relay.primal.net`
-  - `wss://relay.nostr.band`
-- When a visitor opens your permanent link, the browser resolves the latest active endpoint directly from those relays and forwards them to your live HTTPS tunnel.
+  - `wss://relay.snort.social`
+  - `wss://nostr.mom`
+  - `wss://offchain.pub`
+  - `wss://nostr.oxtr.dev`
+  - `wss://relay.nostr.wirednet.jp`
+- When a visitor opens your link, the 100% static browser page at `p2p.zonu.win` resolves the latest active endpoint directly from those relays and forwards them to your live HTTPS tunnel.
 
 ### 4. Zero-Cloud Direct Streaming
 - Files and static websites are streamed directly from your disk to the visitor's browser.
@@ -73,7 +78,8 @@ Temporary links change whenever a tunnel restarts. **Permanent Links** solve thi
 
 | Layer | Implementation |
 | --- | --- |
-| **Filesystem Isolation** | Strict path-traversal sandboxing and automatic filtering of hidden/system files. |
+| **Filesystem & Route Isolation** | Strict path-traversal sandboxing, automatic filtering of hidden/system files, and strict tunnel-root isolation so bare tunnel URLs never expose unrelated modules. |
+| **Single-Instance & Silent Autostart** | Kernel-atomic Windows named mutex prevents duplicate Portable/Installed launches on boot, with zero-flash hidden System Tray startup. |
 | **Password Protection** | Global Default Password Lock, Per-Link Custom Password Override, optional Admin Contact Note, and single-click lock disable per link. |
 | **Scoped Advanced Access** | Payments and approvals are strictly scoped per link — paying for Link A never unlocks Link B unless an admin explicitly grants **All-Link VIP** access. |
 | **Manual Exposure Control** | Local Server and public Tunnel controls are strictly user-initiated. |

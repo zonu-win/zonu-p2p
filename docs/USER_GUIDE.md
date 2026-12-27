@@ -3,7 +3,7 @@
 > Official offline-mirrored guide for **Zonu P2P v1.0.0** by **Zonu.Win**.  
 > Interactive Web Edition: [https://p2p.zonu.win/guide](https://p2p.zonu.win/guide)
 
-This guide covers all **7 core modules** in Zonu P2P so every user can immediately understand every tab, toggle, and control.
+This guide covers all **8 core modules** in Zonu P2P so every user can immediately understand every tab, toggle, and control.
 
 ---
 
@@ -12,10 +12,11 @@ This guide covers all **7 core modules** in Zonu P2P so every user can immediate
 1. [Connect & Share (Normal User)](#1-connect--share-normal-user)
 2. [Saved Links](#2-saved-links)
 3. [Live Website Test & Saved Websites](#3-live-website-test--saved-websites)
-4. [Engine Settings & Browser File Manager](#4-engine-settings--browser-file-manager)
-5. [Optional Advanced User Mode](#5-optional-advanced-user-mode)
-6. [About, Privacy & Built-In User Guide](#6-about-privacy--built-in-user-guide)
-7. [Security & Privacy Guarantees](#7-security--privacy-guarantees)
+4. [Live Broadcast & Remote Camera Studio](#4-live-broadcast--remote-camera-studio)
+5. [Engine Settings & Browser File Manager](#5-engine-settings--browser-file-manager)
+6. [Optional Advanced User Mode](#6-optional-advanced-user-mode)
+7. [About, Privacy & Built-In User Guide](#7-about-privacy--built-in-user-guide)
+8. [Security & Privacy Guarantees](#8-security--privacy-guarantees)
 
 ---
 
@@ -65,21 +66,34 @@ Host local static web builds directly from your PC as clean live preview URLs �
 
 ---
 
-## 4. Engine Settings & Browser File Manager
+## 4. Live Broadcast & Remote Camera Studio
 
-Recipients install nothing — every shared folder opens in a responsive browser-based file manager.
+Turn phones, tablets, or external cameras into a live multi-camera broadcast and remote shooting studio directly over your single shared tunnel — zero app installation required on camera devices.
 
-- **Rich Browser Previews:** Built-in preview for video, audio, images, and PDF files.
+- **Phone Live Mode vs PC Control Mode:** Camera operators choose whether the phone runs in **Phone Live Mode** (recordings save locally on the phone; PC views live preview) or **PC Control Mode** (PC remotely triggers photo captures and video recordings that save straight to your computer).
+- **Multi-Camera Grid & Smart Device Naming:** Connect multiple devices simultaneously with automatic layout fitting, unique device naming, manual orientation controls, WebRTC streaming with WebSocket relay fallback, and disconnect/reconnect controls.
+- **Two-Way Talk Mic & Audience Live Share:** Enable the muted-by-default **Talk Mic** from PC to speak directly to connected camera operators, or share a clean **Audience Live Link** for viewers.
+- **Battery-Saver & Full-Screen HUD Mode:** Mobile camera view includes battery-friendly streaming optimizations and double-tap full-screen clean HUD mode.
+- **Captures Gallery & Format Controls:** Browse captured photos and videos in a File Manager-style gallery with built-in media playback. Configure output video format (`MP4`, `WebM`, `MKV`, `AVI`), photo format (`JPG`, `PNG`, `WebP`), resolution, and quality in Broadcast Settings.
+- **Saved Broadcasts:** Save permanent broadcast links with custom passwords, expiration rules, and **JSON Import / Export**.
+
+---
+
+## 5. Engine Settings & Browser File Manager
+
+Recipients install nothing — every shared folder opens in a responsive browser-based file manager with PWA install support and native mobile back-button navigation.
+
+- **Rich Browser Previews & Pro Media Player:** Built-in slideshow photo viewer, multi-language video audio track switcher, persistent volume across videos and audio, embedded audio cover art, optional watermark toggle (including fullscreen), and PDF preview.
 - **ZIP Folder Downloads:** Visitors can download entire folders as ZIP archives with one click.
 - **Drag-and-Drop Uploads:** Let clients or teammates upload files directly into your shared folder.
 - **Upload-Only Mode:** Hides your existing files from visitors while still permitting uploads and new folder creation. Turning Upload-Only Mode **OFF** automatically restores your previous permission toggles.
 - **Global Default Password & Admin Note:** Apply a baseline password across links and customize the contact message shown on the lock screen.
 - **Custom Branding + Tagline:** Personalize the browser portal title and subtitle.
-- **Desktop Utilities:** Minimize to **System Tray** while shares remain active, and optional **Start with Windows**.
+- **Desktop Utilities:** Minimize to **System Tray** while shares remain active, silent zero-flash **Start with Windows**, and kernel-atomic single-instance protection.
 
 ---
 
-## 5. Optional Advanced User Mode
+## 6. Optional Advanced User Mode
 
 Toggle **Advanced User Mode** ON from the sidebar when you need expiring links, user accounts, approvals, or paid access portals. Turn it OFF anytime to keep the interface clean — existing saved links keep enforcing their configured rules.
 
@@ -108,7 +122,7 @@ Toggle **Advanced User Mode** ON from the sidebar when you need expiring links, 
 
 ---
 
-## 6. About, Privacy & Built-In User Guide
+## 7. About, Privacy & Built-In User Guide
 
 Everything is available offline inside the desktop app under **About**:
 - Offline searchable **User Guide** mirroring [https://p2p.zonu.win/guide](https://p2p.zonu.win/guide)
@@ -117,7 +131,7 @@ Everything is available offline inside the desktop app under **About**:
 
 ---
 
-## 7. Security & Privacy Guarantees
+## 8. Security & Privacy Guarantees
 
 - **Zero Telemetry:** No analytics, telemetry, or background tracking.
 - **Zero Cloud Uploads:** Files stream directly from your device to visitors over LAN/Wi-Fi or an encrypted Cloudflare Tunnel.

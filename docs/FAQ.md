@@ -19,11 +19,11 @@ Zonu P2P is **100% Freeware** — free forever for both personal and commercial 
 
 You can start or stop both controls independently. Turning **Stop Tunnel** off immediately ends public internet access while keeping your Local Wi-Fi share running.
 
-### 5. How does the Single Shared Cloudflare Tunnel handle multiple links and websites?
-Instead of launching a separate tunnel process for each link, Zonu P2P runs **one shared `cloudflared` process** and routes traffic internally via a Rust Axum reverse router. Main Sharing, Saved Links, Live Website Test, Saved Websites, and Advanced Share Links all run concurrently through that single tunnel cleanly.
+### 5. How does the Single Shared Cloudflare Tunnel handle multiple links, websites, and broadcasts?
+Instead of launching a separate tunnel process for each link, Zonu P2P runs **one shared `cloudflared` process** and routes traffic internally via a Rust Axum reverse router. Main Sharing, Saved Links, Live Website Test, Saved Websites, Live Broadcast, and Advanced Share Links all run concurrently through that single tunnel cleanly with strict route isolation.
 
-### 6. How do Permanent Links work without a central database?
-Permanent links (`https://p2p.zonu.win/#...`) use decentralized public **Nostr relays** (`wss://relay.damus.io`, `wss://nos.lol`, `wss://relay.primal.net`, `wss://relay.nostr.band`). Whenever your tunnel restarts, Zonu P2P automatically publishes the new endpoint to those relays so your permanent URL remains unchanged.
+### 6. How do Branded Short Links & Permanent Links work without a central database or Workers?
+Branded 14-character `#` short links (`https://p2p.zonu.win/#s/...`, `#w/...`, `#c/...`, `#v/...`) and full 64-character permanent links use a 100% static resolver (zero Cloudflare Workers) backed by **8 live public Nostr relays** (`wss://relay.damus.io`, `wss://nos.lol`, `wss://relay.primal.net`, `wss://relay.snort.social`, `wss://nostr.mom`, `wss://offchain.pub`, `wss://nostr.oxtr.dev`, `wss://relay.nostr.wirednet.jp`). Whenever your tunnel restarts, Zonu P2P automatically publishes the new endpoint to those relays so your permanent URL remains unchanged.
 
 ### 7. Can I show a client my local React, Vite, or Next.js website before deploying?
 **Yes.** Use **Live Website Test** to point directly at your build folder (e.g., `dist/` or `out/`). Enable **SPA Fallback**, **Clean URLs**, and **No-Cache Dev Mode** for clean client previews with zero file manager UI exposed.
@@ -51,7 +51,10 @@ Get-FileHash .\zonu-p2p-portable.exe -Algorithm SHA256
 ```
 
 ### 12. Are macOS, Linux, and Android native apps available?
-**Windows 10/11 (x64)** is officially available today (`v1.0.0`). **macOS Universal (`.dmg`)**, **Linux (`.AppImage`, `.deb`, `.rpm`)**, and **Android Companion (`.apk`)** are on our roadmap. Meanwhile, visitors on all of those platforms can use the browser-based Web Receiver and Live Website previews right now.
+**Windows 10/11 (x64)** is officially available today (`v1.0.0`). **macOS Universal (`.dmg`)**, **Linux (`.AppImage`, `.deb`, `.rpm`)**, and **Android Companion (`.apk`)** are on our active release roadmap. Meanwhile, visitors on all of those platforms can use the browser-based Web Receiver, Live Website previews, and Live Broadcast camera/audience links right now.
+
+### 13. How does Live Broadcast & Remote Camera Control work?
+Open **Live Broadcast** in Zonu P2P to generate a secure camera link. Any phone or device opens that link in a browser (no install needed) and streams live to your PC over your single shared tunnel. Operators can stay in **Phone Live Mode** (local recordings on phone) or switch to **PC Control Mode** so the host PC can remotely capture photos, record videos directly into **Captures Gallery**, speak via two-way **Talk Mic**, or share a view-only **Audience Live Link**.
 
 ---
 

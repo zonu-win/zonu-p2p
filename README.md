@@ -4,7 +4,7 @@
 
 # Zonu P2P
 
-**Direct P2P file sharing, permanent decentralized links & live static website hosting straight from your PC.**
+**Direct P2P file sharing, multi-camera live broadcast, permanent decentralized links & live static website hosting straight from your PC.**
 
 [![Version](https://img.shields.io/badge/Version-v1.0.0-2563eb?style=for-the-badge)](https://github.com/zonu-win/zonu-p2p/releases)
 [![Platforms](https://img.shields.io/badge/Platforms-Windows%20%7C%20macOS%20%7C%20Linux%20%7C%20Android-0284c7?style=for-the-badge)](https://p2p.zonu.win/download)
@@ -31,7 +31,7 @@
 
 **Zonu P2P** is a lightweight, privacy-first **direct P2P file sharing and live static website hosting desktop app** built with **Rust (Tokio + Axum)** and **Tauri v2** by **Zonu.Win (Zonu Organisation)**. Instead of uploading gigabytes of files to third-party cloud storage or paying monthly tunnel subscriptions, Zonu P2P turns your own computer into a fast, secure, self-hosted sharing hub in one click.
 
-Share any folder straight from your disk over **Local Wi-Fi (LAN)** for ultra-fast offline transfers, or publish it worldwide over encrypted **HTTPS** using a **Single Shared Cloudflare Tunnel**—no port forwarding, no account registration, and no file-size limits. With decentralized **Nostr-backed Permanent Links** (`https://p2p.zonu.win/#...`), clients and teammates can bookmark one fixed URL that stays valid even after tunnel restarts or IP changes.
+Share any folder straight from your disk over **Local Wi-Fi (LAN)** for ultra-fast offline transfers, publish it worldwide over encrypted **HTTPS** using a **Single Shared Cloudflare Tunnel**, or turn phones and cameras into a **multi-camera Live Broadcast & Remote Shooting studio**—with no port forwarding, no account registration, and no file-size limits. With decentralized **Nostr-backed Permanent & Branded 14-char Short Links** (`https://p2p.zonu.win/#...`), clients and teammates get clean, 100% static, zero-database URLs that stay valid even after tunnel restarts or IP changes.
 
 Designed as a **cross-platform ecosystem** for **Windows, macOS, Linux, and Android** (with Windows 10/11 `x64` available now and native macOS, Linux, and Android builds on the active release roadmap), Zonu P2P requires **zero installation for receivers**: anyone can open your shared files, stream media, upload deliverables, or preview live websites directly inside any modern web browser.
 
@@ -47,6 +47,7 @@ Designed as a **cross-platform ecosystem** for **Windows, macOS, Linux, and Andr
 | **Client Dropboxes & Submissions**<br /><sub>Upload-Only Mode</sub> | Turn on **Upload-Only Mode** to collect large files, assignments, or client assets via drag-and-drop while keeping all existing files in your folder completely hidden. |
 | **Digital Creators, Tutors & Agencies**<br /><sub>Gated & Paid File Access</sub> | Enable optional **Advanced User Mode** to issue **One-Time**, **Time-Based**, or **User-Based** expiring links, enforce logins & multi-device limits, and accept multi-currency payments with customizable checkout, Thank You, and 404 Expired pages. |
 | **Always-On Project Vaults**<br /><sub>Permanent Zero-Database Links</sub> | Save fixed **Permanent Links** with custom avatars, colors, passwords, and ON/OFF switches so clients always use the same URL—no cloud accounts or databases required. |
+| **Creators, Studios & Field Teams**<br /><sub>Multi-Camera Live Broadcast & Remote Shooting</sub> | Connect phones or cameras via a browser link for live multi-camera monitoring, **Phone Live Mode** or **PC Control Mode** remote photo/video capture, two-way **Talk Mic**, **Audience Live Share**, and a built-in **Captures Gallery**—all over your single shared tunnel. |
 
 > Explore step-by-step workflows for every scenario in [`docs/USE_CASES.md`](./docs/USE_CASES.md).
 
@@ -246,6 +247,7 @@ Explore the real **Zonu P2P v1.0.0** desktop & Web File Manager interface — cl
 | **Single Shared Tunnel for Multiple Links** | Yes (multiplexed) | N/A | 1 process per link |
 | **Decentralized Permanent Links (No DB)** | Yes (Nostr relays) | Cloud links | Paid plans |
 | **Built-In Live Static Website Preview** | Yes (SPA / Clean URLs) | No | Manual server |
+| **Multi-Camera Live Broadcast & Remote Capture** | Yes (WebRTC + WS Relay) | No | No |
 | **Upload-Only Drop Mode** | Yes (auto-restores toggles) | Paid / complex | No |
 | **Optional Login, Payment & 404 Portal** | Yes (6 views) | No | No |
 | **Zero Telemetry & Zero Ads** | Yes | No | Varies |
@@ -253,17 +255,18 @@ Explore the real **Zonu P2P v1.0.0** desktop & Web File Manager interface — cl
 
 ---
 
-## Complete Feature Overview (All 7 Modules)
+## Complete Feature Overview (All 8 Modules)
 
 | Module | What It Does |
 | --- | --- |
-| **1. Connect & Share** | Pick any local folder and share over **Local Wi-Fi (LAN)** or worldwide **HTTPS** with independent **Start/Stop Local Server** and **Start/Stop Tunnel** buttons, Temporary & Permanent links, QR codes, and live network activity. |
+| **1. Connect & Share** | Pick any local folder and share over **Local Wi-Fi (LAN)** or worldwide **HTTPS** with independent **Start/Stop Local Server** and **Start/Stop Tunnel** buttons, branded 14-char `#` Temporary & Permanent links, QR codes, and live network activity. |
 | **2. Saved Links** | Manage multiple permanent folder shares with custom names, colors, uploaded avatars, drag-and-drop card ordering, per-link Engine Settings & Password Lock (+ Admin Contact Note), ON/OFF switches, safe link regeneration, and **JSON Import/Export**. |
 | **3. Live Website Test & Saved Websites** | Serve local HTML/CSS/JS, React, Vite, or Next.js static builds as clean live buyer previews—no file manager UI exposed. Includes SPA Fallback, Clean URLs, No-Cache Dev Mode, Clear Cache, Temporary/Permanent links, QR codes, and **JSON Import/Export**. |
-| **4. Engine Settings & Browser File Manager** | Zero-install responsive web receiver with in-browser video/audio/image/PDF preview, ZIP folder downloads, drag-and-drop uploads, **Upload-Only Mode** (hides host files & restores prior toggles when turned off), Global Default Password, Custom Branding + Tagline, System Tray background sharing, and Start with Windows. |
-| **5. Optional Advanced User Mode** | Toggleable **Share Links** (One-Time, Time-Based with pause/resume timer, User-Based limits, Save Rule promotion), **User Control** (multi-device limits, per-link approval & All-Link VIP access), **Multi-Currency Payments** (USD, EUR, GBP, CNY, RUB, etc. + webhook auto-activation), and a **6-View Portal Designer** (Login, Registration, Payment Checkout, Contact Form, Thank You, 404 Expired Page) with Google sign-in config & custom API hooks. |
-| **6. Built-In About & Offline User Guide** | Full offline searchable User Guide, Privacy Policy, Freeware License Terms, Architecture overview, and Changelog inside the desktop app. |
-| **7. Security & Privacy** | Path-traversal sandboxing, hidden/system file filtering, per-link password/payment/approval isolation, explicit user-started tunnels, zero analytics, and verified SHA-256 releases. |
+| **4. Live Broadcast & Remote Camera Studio** | Connect multiple phones/cameras via a clean browser link (zero app install) with **Phone Live Mode** and **PC Control Mode**, remote photo capture & video recording (configurable `MP4`/`WebM`/`MKV`/`AVI` & `JPG`/`PNG`/`WebP` + quality/FPS), two-way **Talk Mic**, **Audience Live Share**, auto-fitting multi-camera grid with manual orientation, battery-saver & full-screen HUD mode, **Captures Gallery** with built-in media player, and **Saved Broadcasts** with JSON Import/Export. |
+| **5. Engine Settings & Browser File Manager** | Zero-install responsive web receiver (with PWA install support & mobile back-button navigation) featuring slideshow image viewer, multi-language video audio track switcher, persistent volume, audio cover art, optional watermark toggle, ZIP folder downloads, drag-and-drop uploads, **Upload-Only Mode** (hides host files & restores prior toggles when turned off), Global Default Password, Custom Branding + Tagline, silent zero-flash Windows autostart, and System Tray background sharing. |
+| **6. Optional Advanced User Mode** | Toggleable **Share Links** (One-Time, Time-Based with pause/resume timer, User-Based limits, Save Rule promotion), **User Control** (multi-device limits, per-link approval & All-Link VIP access), **Multi-Currency Payments** (USD, EUR, GBP, CNY, RUB, etc. + webhook auto-activation), and a **6-View Portal Designer** (Login, Registration, Payment Checkout, Contact Form, Thank You, 404 Expired Page) with Google sign-in config & custom API hooks. |
+| **7. Built-In About & Offline User Guide** | Full offline searchable User Guide, Privacy Policy, Freeware License Terms, Architecture overview, and Changelog inside the desktop app. |
+| **8. Security & Privacy** | Path-traversal sandboxing, strict tunnel-root isolation, hidden/system file filtering, per-link password/payment/approval isolation, Windows kernel single-instance mutex, explicit user-started tunnels, zero analytics, and verified SHA-256 releases. |
 
 ---
 
@@ -315,8 +318,9 @@ flowchart LR
 | **Web Receiver Compatibility** | Windows, macOS, Linux, Android & iOS (any modern browser, zero install) |
 | **Core Stack** | Rust (Tokio + Axum) + Tauri v2 + React + TypeScript + Tailwind CSS 4 |
 | **Build Optimization** | Native binary (`opt-level = "z"`, full LTO, stripped symbols) |
-| **Tunnel Engine** | Single globally cached `cloudflared` tunnel multiplexed across all modules |
-| **Permanent Link Index** | Decentralized Nostr relays (`damus.io`, `nos.lol`, `primal.net`, `nostr.band`) |
+| **Tunnel Engine** | Single globally cached `cloudflared` tunnel multiplexed across all modules (File Sharing, Live Website Test & Live Broadcast) |
+| **Branded Short & Permanent Links** | 100% static `#` hash resolver (`p2p.zonu.win/#s/...`, `#w/...`, `#c/...`, `#v/...`, 14-char codes & 64-char permanent keys) — zero Workers, zero database |
+| **Permanent Link Index** | 8 decentralized public Nostr relays (`relay.damus.io`, `nos.lol`, `relay.primal.net`, `relay.snort.social`, `nostr.mom`, `offchain.pub`, `nostr.oxtr.dev`, `relay.nostr.wirednet.jp`) |
 | **Cloud Storage Required** | None (0 bytes uploaded to Zonu.Win servers) |
 | **Telemetry / Analytics** | None (0 tracking requests) |
 | **Publisher** | Zonu.Win (Zonu Organisation) |
@@ -362,7 +366,7 @@ No. **Start/Stop Local Server** and **Start/Stop Tunnel** are completely indepen
 <details>
 <summary><b>Can I run multiple folders and live websites at the same time?</b></summary>
 
-Yes. All modules—Main Sharing, Saved Links, Live Website Test, Saved Websites, and Advanced Share Links—share **one multiplexed Cloudflare Tunnel** with zero port conflicts.
+Yes. All modules—Main Sharing, Saved Links, Live Website Test, Saved Websites, Live Broadcast, and Advanced Share Links—share **one multiplexed Cloudflare Tunnel** with zero port conflicts.
 
 </details>
 
@@ -380,7 +384,7 @@ For general bugs or feature ideas, open a [GitHub Issue](https://github.com/zonu
 
 </details>
 
-Read all 12 detailed Q&As in [`docs/FAQ.md`](./docs/FAQ.md).
+Read all 13 detailed Q&As in [`docs/FAQ.md`](./docs/FAQ.md).
 
 ---
 
@@ -388,11 +392,11 @@ Read all 12 detailed Q&As in [`docs/FAQ.md`](./docs/FAQ.md).
 
 | Document | Description |
 | --- | --- |
-| [`docs/USE_CASES.md`](./docs/USE_CASES.md) | Step-by-step real-world workflows (web preview, media delivery, LAN, dropbox, paid portals) |
-| [`docs/USER_GUIDE.md`](./docs/USER_GUIDE.md) | Complete 7-module reference & button guide |
+| [`docs/USE_CASES.md`](./docs/USE_CASES.md) | Step-by-step real-world workflows (web preview, media delivery, LAN, dropbox, paid portals, live broadcast) |
+| [`docs/USER_GUIDE.md`](./docs/USER_GUIDE.md) | Complete 8-module reference & button guide |
 | [`docs/SCREENSHOTS.md`](./docs/SCREENSHOTS.md) | Full 16-screen visual walkthrough & option descriptions (Desktop App + Web File Manager) |
-| [`docs/ARCHITECTURE.md`](./docs/ARCHITECTURE.md) | Rust engine, shared tunnel multiplexing, Nostr links & security layers |
-| [`docs/FAQ.md`](./docs/FAQ.md) | 12 detailed answers on features, licensing, safety & verification |
+| [`docs/ARCHITECTURE.md`](./docs/ARCHITECTURE.md) | Rust engine, shared tunnel multiplexing, 8 Nostr relays & security layers |
+| [`docs/FAQ.md`](./docs/FAQ.md) | 13 detailed answers on features, live broadcast, licensing, safety & verification |
 | [`CHANGELOG.md`](./CHANGELOG.md) | Release history and `v1.0.0` highlights |
 | [`SECURITY.md`](./SECURITY.md) | Vulnerability reporting & SHA-256 verification policy |
 | [`SHA256SUMS.txt`](./SHA256SUMS.txt) | Official cryptographic checksums for all Windows `v1.0.0` binaries |

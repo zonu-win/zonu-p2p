@@ -66,7 +66,18 @@ Give clients or teammates **one bookmarkable link** (`https://p2p.zonu.win/#...`
 
 1. Switch **Worldwide Link** from **Temporary** to **Permanent** and click **Save**.
 2. Customize the card name, avatar photo, accent color, and password note inside **Saved Links**.
-3. Whenever you toggle the card ON, Zonu P2P automatically publishes your live encrypted endpoint to decentralized Nostr relays—zero accounts or central databases required.
+3. Whenever you toggle the card ON, Zonu P2P automatically publishes your live encrypted endpoint to 8 decentralized public Nostr relays—zero accounts, zero Workers, and zero central databases required.
+
+---
+
+## 7. Creators, Studios & Field Teams — Multi-Camera Live Broadcast & Remote Shooting
+
+Use phones or tablets as wireless studio cameras with live PC monitoring, two-way communication, and direct-to-PC capture.
+
+1. Open **Live Broadcast** and start your broadcast link (Temporary 14-char branded `#c/` link or Permanent saved broadcast).
+2. Open the camera link on one or more phones (no app install needed) and select **Phone Live Mode** or **PC Control Mode**.
+3. Watch all connected cameras in the auto-fitting **Live Mode** grid, switch orientation if needed, and toggle **Talk Mic** when you want to speak to the camera operator.
+4. Capture photos or record videos remotely (saved directly into **Captures Gallery** in your chosen `JPG`/`PNG`/`WebP` or `MP4`/`WebM`/`MKV`/`AVI` format) or share an **Audience Live Link** with viewers.
 
 ---
 
