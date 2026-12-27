@@ -37,9 +37,9 @@ When **Upload-Only Mode** is enabled in Engine Settings (or overridden per Saved
 ### 10. Which Windows edition should I download: Setup, MSI, or Portable?
 | Edition | File | Recommended For |
 | --- | --- | --- |
-| **Setup Installer (.exe)** | `zonu-p2p-setup.exe` (2.91 MB) | Most home/office Windows users (Start Menu shortcut, clean install/uninstall, optional autostart). |
-| **MSI Installer (.msi)** | `zonu-p2p.msi` (4.57 MB) | Managed IT environments, enterprise deployment, and Group Policy distribution. |
-| **Portable Standalone (.exe)** | `zonu-p2p-portable.exe` (7.44 MB) | Running directly from any folder or USB drive with zero installation. |
+| **Setup Installer (.exe)** | `zonu-p2p-setup.exe` (3.73 MB) | Most home/office Windows users (Start Menu shortcut, clean install/uninstall, optional autostart). |
+| **MSI Installer (.msi)** | `zonu-p2p.msi` (5.62 MB) | Managed IT environments, enterprise deployment, and Group Policy distribution. |
+| **Portable Standalone (.exe)** | `zonu-p2p-portable.exe` (9.56 MB) | Running directly from any folder or USB drive with zero installation. |
 
 ### 11. How do I verify my downloaded file is authentic?
 Check its SHA-256 hash in PowerShell and compare it against [`../SHA256SUMS.txt`](../SHA256SUMS.txt) or [`https://p2p.zonu.win/version.json`](https://p2p.zonu.win/version.json):
@@ -51,7 +51,7 @@ Get-FileHash .\zonu-p2p-portable.exe -Algorithm SHA256
 ```
 
 ### 12. Are macOS, Linux, and Android native apps available?
-**Windows 10/11 (x64)** is officially available today (`v1.0.0`). **macOS Universal (`.dmg`)**, **Linux (`.AppImage`, `.deb`, `.rpm`)**, and **Android Companion (`.apk`)** are on our active release roadmap. Meanwhile, visitors on all of those platforms can use the browser-based Web Receiver, Live Website previews, and Live Broadcast camera/audience links right now.
+**Windows 10/11 (x64)**, **Linux x64** (`.deb`, `.rpm`, `.AppImage`), and **Android ARM64** (`.apk`) are all officially available today (`v1.0.0`). **macOS Universal (`.dmg`)** is coming soon. Meanwhile, visitors on macOS, iOS, and every other platform can already use the browser-based Web Receiver, Live Website previews, and Live Broadcast camera/audience links right now.
 
 ### 13. How does Live Broadcast & Remote Camera Control work?
 Open **Live Broadcast** in Zonu P2P to generate a secure camera link. Any phone or device opens that link in a browser (no install needed) and streams live to your PC over your single shared tunnel. Operators can stay in **Phone Live Mode** (local recordings on phone) or switch to **PC Control Mode** so the host PC can remotely capture photos, record videos directly into **Captures Gallery**, speak via two-way **Talk Mic**, or share a view-only **Audience Live Link**.
