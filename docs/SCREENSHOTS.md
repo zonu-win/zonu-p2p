@@ -1,6 +1,6 @@
 # Zonu P2P Visual Walkthrough & Screenshots
 
-A complete 16-screen tour of **Zonu P2P v1.0.0** — covering the Windows desktop host app (file sharing, permanent links, live website hosting, optional Advanced User Mode, payments, portal design, engine settings, runtime diagnostics) and the **Built-In Web File Manager** that receivers open in any browser with zero installation.
+A complete 21-screen tour of **Zonu P2P v1.0.0** — covering the Windows desktop host app (file sharing, permanent links, live website hosting, Live Broadcast & Remote Camera Studio, optional Advanced User Mode, payments, portal design, engine settings, runtime diagnostics) and the **Built-In Web File Manager** that receivers open in any browser with zero installation.
 
 ---
 
@@ -175,6 +175,55 @@ A complete 16-screen tour of **Zonu P2P v1.0.0** — covering the Windows deskto
 
 - **High-Contrast Dark Mode** — One-click theme toggle switches the entire Web File Manager (sidebar, upload dropzone, search bar, cards, and media viewers) to a comfortable dark palette.
 - **Visual Photo Gallery Grid** — Selecting **`Photos`** in Grid View transforms the portal into a responsive high-resolution thumbnail gallery (`PNG`, `JPG`, `WebP`, `GIF`, `SVG`), complete with quick-preview lightbox icons, format/size metadata, and instant **`Download`** buttons.
+
+---
+
+## 17. Live Broadcast & Remote Camera Studio
+
+![Live Broadcast & Remote Camera Studio](../.github/assets/screenshots/17-live-broadcast-studio.png)
+
+- **Dual Worldwide HTTPS Broadcast Links** — Generates separate encrypted **`Camera Studio Link (Open on Phone)`** and **`Live Viewer Link (Share with Audience)`** URLs with quick **`Copy`**, **QR Code**, **Share**, and **Open** actions.
+- **Temporary & Permanent Modes** — Switch between instant disposable broadcast links and permanent Nostr-backed channels via **`Save Permanent Broadcast`**.
+- **Security & Studio Settings** — Configure **`Global Lock`**, output video/photo formats & quality in **`Broadcast Settings`**, and launch the live monitor with **`Open Live Mode →`**.
+- **Live Broadcast Flow Diagram** — Real-time status pipeline showing **`Camera Studio → Host PC Hub → Live Audience`**, **`Connected Cameras (0/6)`**, **`Broadcast Tunnel`**, and **`Live Viewers`**.
+
+---
+
+## 18. Live Mode — Phone Live Mode Preview
+
+![Live Mode — Phone Live Mode Preview](../.github/assets/screenshots/18-live-mode-phone-live.png)
+
+- **Multi-Camera Live Grid** — Monitor up to 6 connected devices (`Live Cameras 1/6`) with automatic smart device naming (e.g., `Xiaomi 2109119DG`), resolution/orientation readout (`720p · Portrait`), and one-click **`Share Live`** audience sharing.
+- **Privacy-First `Phone Live Mode`** — Displays live video preview on PC while keeping camera recordings local to the phone until the operator switches to PC Control on their device.
+- **Live Controls** — Includes two-way **`Talk Mic`**, manual orientation/rotation, audio mute/unmute, fullscreen view, refresh, and **`Disconnect`** (moves paused devices to the **`Disconnected`** tab for instant reconnect).
+
+---
+
+## 19. Live Mode — PC Control Active (Remote Shooting)
+
+![Live Mode — PC Control Active](../.github/assets/screenshots/19-live-mode-pc-control.png)
+
+- **Remote Capture Straight to PC** — When the phone operator enables **`PC Control Active`**, the desktop host unlocks **`Photo → PC`** and **`Record → PC`** controls that save captures directly into your computer's Captures Gallery.
+- **Remote Camera Hardware Controls** — Toggle front/rear lens with **`Flip`**, control phone torch with **`Flash`**, and communicate live using the muted-by-default two-way **`Talk Mic`**.
+
+---
+
+## 20. Live Mode — Captures Gallery (File Manager View)
+
+![Live Mode — Captures Gallery](../.github/assets/screenshots/20-live-mode-captures-gallery.png)
+
+- **File Manager-Style Media Gallery** — Browse all remotely captured photos and videos with **`All Files`**, **`Photos`**, and **`Videos`** category tabs, live **`Storage Used`** readout, and one-click **`Open Folder`**.
+- **Search, Sort & Built-In Media Player** — Filter captures by name, sort by **`Newest First`**, toggle **Grid / List View**, and play videos or inspect photos directly in the built-in full-featured player.
+
+---
+
+## 21. Saved Broadcasts
+
+![Saved Broadcasts](../.github/assets/screenshots/21-saved-broadcasts.png)
+
+- **Permanent Multi-Camera Channels** — Create persistent broadcast channels via **`+ New Permanent Broadcast`** or back up/migrate configurations with JSON **`Import` / `Export`**.
+- **Smart Filter Tabs** — Filter channels across **`All`**, **`Online`**, **`Offline`**, **`Protected`**, and **`Custom Rules`**.
+- **Per-Channel Controls** — Each card displays branded **`p2p.zonu.win/#...`** Camera & Audience links with individual Copy/QR/Share/Open buttons, **`Open Camera`**, **Edit**, **Delete** (with confirmation), and an instant **ON/OFF** switch.
 
 ---
 

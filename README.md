@@ -94,7 +94,7 @@ Get-FileHash .\zonu-p2p-portable.exe -Algorithm SHA256
 
 ## Interface & Screenshots
 
-Explore the real **Zonu P2P v1.0.0** desktop & Web File Manager interface — click any image to zoom, or open the [full 16-screen walkthrough (`docs/SCREENSHOTS.md`)](./docs/SCREENSHOTS.md).
+Explore the real **Zonu P2P v1.0.0** desktop, Live Broadcast Studio & Web File Manager interface — click any image to zoom, or open the [full 21-screen walkthrough (`docs/SCREENSHOTS.md`)](./docs/SCREENSHOTS.md).
 
 ### Connect & Share — Light & Dark Mode
 
@@ -141,7 +141,46 @@ Explore the real **Zonu P2P v1.0.0** desktop & Web File Manager interface — cl
   </tr>
 </table>
 
-### Explore All 16 Screens
+### Live Broadcast & Remote Camera Studio
+
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <img src=".github/assets/screenshots/17-live-broadcast-studio.png" alt="Live Broadcast & Remote Camera Studio" /><br />
+      <sub><b>Live Broadcast Studio</b> — Separate encrypted <code>Camera Studio Link</code> &amp; <code>Live Viewer Link</code>, <code>Temporary</code> / <code>Permanent</code> modes, <code>Global Lock</code>, <code>Broadcast Settings</code>, and real-time <code>Camera Studio → Host PC Hub → Live Audience</code> flow.</sub>
+    </td>
+    <td width="50%" align="center">
+      <img src=".github/assets/screenshots/19-live-mode-pc-control.png" alt="Live Mode — PC Control Active Remote Shooting" /><br />
+      <sub><b>Live Mode (PC Control Active)</b> — Watch up to 6 connected phones live (<code>720p</code>) and remotely trigger <code>Photo → PC</code>, <code>Record → PC</code>, camera <code>Flip</code>, <code>Flash</code>, and two-way <code>Talk Mic</code> straight from your computer.</sub>
+    </td>
+  </tr>
+</table>
+
+### Explore All 21 Screens
+
+<details>
+<summary><b>Live Broadcast — Phone Live Mode, Captures Gallery &amp; Saved Broadcasts (3 more screens)</b></summary>
+
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <img src=".github/assets/screenshots/18-live-mode-phone-live.png" alt="Live Mode — Phone Live Mode Preview" /><br />
+      <sub><b>Phone Live Mode Preview</b> — Privacy-first camera mode where recordings stay on the phone while PC monitors live, speaks via <code>Talk Mic</code>, or shares an <code>Audience Live</code> link.</sub>
+    </td>
+    <td width="50%" align="center">
+      <img src=".github/assets/screenshots/20-live-mode-captures-gallery.png" alt="Live Mode — Captures Gallery" /><br />
+      <sub><b>Captures Gallery (File Manager View)</b> — Browse remote photos and videos with <code>All Files</code>, <code>Photos</code>, and <code>Videos</code> filters, storage meter, <code>Open Folder</code>, search, and Grid/List switching.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center">
+      <img src=".github/assets/screenshots/21-saved-broadcasts.png" alt="Saved Broadcasts" width="70%" /><br />
+      <sub><b>Saved Broadcasts</b> — Manage permanent multi-camera channels with filter tabs (<code>All</code>, <code>Online</code>, <code>Offline</code>, <code>Protected</code>, <code>Custom Rules</code>), branded <code>p2p.zonu.win/#...</code> Camera &amp; Viewer links, ON/OFF switches, and JSON <code>Import</code>/<code>Export</code>.</sub>
+    </td>
+  </tr>
+</table>
+
+</details>
 
 <details>
 <summary><b>Built-In Web File Manager — List View &amp; Audio Grid (2 more screens)</b></summary>
@@ -233,7 +272,7 @@ Explore the real **Zonu P2P v1.0.0** desktop & Web File Manager interface — cl
 
 </details>
 
-<p align="center"><a href="./docs/SCREENSHOTS.md"><b>View Full 16-Screen Walkthrough &amp; Option Descriptions →</b></a></p>
+<p align="center"><a href="./docs/SCREENSHOTS.md"><b>View Full 21-Screen Walkthrough &amp; Option Descriptions →</b></a></p>
 
 ---
 
@@ -394,7 +433,7 @@ Read all 13 detailed Q&As in [`docs/FAQ.md`](./docs/FAQ.md).
 | --- | --- |
 | [`docs/USE_CASES.md`](./docs/USE_CASES.md) | Step-by-step real-world workflows (web preview, media delivery, LAN, dropbox, paid portals, live broadcast) |
 | [`docs/USER_GUIDE.md`](./docs/USER_GUIDE.md) | Complete 8-module reference & button guide |
-| [`docs/SCREENSHOTS.md`](./docs/SCREENSHOTS.md) | Full 16-screen visual walkthrough & option descriptions (Desktop App + Web File Manager) |
+| [`docs/SCREENSHOTS.md`](./docs/SCREENSHOTS.md) | Full 21-screen visual walkthrough & option descriptions (Desktop App, Live Broadcast Studio & Web File Manager) |
 | [`docs/ARCHITECTURE.md`](./docs/ARCHITECTURE.md) | Rust engine, shared tunnel multiplexing, 8 Nostr relays & security layers |
 | [`docs/FAQ.md`](./docs/FAQ.md) | 13 detailed answers on features, live broadcast, licensing, safety & verification |
 | [`CHANGELOG.md`](./CHANGELOG.md) | Release history and `v1.0.0` highlights |
