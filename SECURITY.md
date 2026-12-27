@@ -29,9 +29,15 @@ We aim to acknowledge reports within **48 hours** and provide updates until a fi
 Always verify downloaded executables against the official SHA-256 checksums published in [`SHA256SUMS.txt`](./SHA256SUMS.txt) and [`https://p2p.zonu.win/version.json`](https://p2p.zonu.win/version.json):
 
 ```powershell
-Get-FileHash .\zonu-p2p-portable.exe -Algorithm SHA256
+# Windows (PowerShell)
 Get-FileHash .\zonu-p2p-setup.exe -Algorithm SHA256
 Get-FileHash .\zonu-p2p.msi -Algorithm SHA256
+Get-FileHash .\zonu-p2p-portable.exe -Algorithm SHA256
+```
+
+```bash
+# Linux / macOS
+sha256sum zonu-p2p.deb zonu-p2p.rpm zonu-p2p.AppImage zonu-p2p.apk
 ```
 
 Only download official binaries from:
