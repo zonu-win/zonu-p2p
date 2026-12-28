@@ -51,7 +51,7 @@ Get-FileHash .\zonu-p2p-portable.exe -Algorithm SHA256
 ```
 
 ### 12. Are macOS, Linux, and Android native apps available?
-**Windows 10/11 (x64)**, **Linux x64** (`.deb`, `.rpm`, `.AppImage`), and **Android ARM64** (`.apk`) are all officially available today (`v1.0.0`). **macOS Universal (`.dmg`)** is coming soon. Meanwhile, visitors on macOS, iOS, and every other platform can already use the browser-based Web Receiver, Live Website previews, and Live Broadcast camera/audience links right now.
+**Windows 10/11 (x64)**, **Linux x64** (`.deb`, `.rpm`, `.AppImage`), and **Android Universal (ARM64 + ARMv7)** (`.apk`) are all officially available today (`v1.0.0`). **macOS Universal (`.dmg`)** is coming soon. Meanwhile, visitors on macOS, iOS, and every other platform can already use the browser-based Web Receiver, Live Website previews, and Live Broadcast camera/audience links right now.
 
 ### 13. How does Live Broadcast & Remote Camera Control work?
 Open **Live Broadcast** in Zonu P2P to generate a secure camera link. Any phone or device opens that link in a browser (no install needed) and streams live to your PC over your single shared tunnel. Operators can stay in **Phone Live Mode** (local recordings on phone) or switch to **PC Control Mode** so the host PC can remotely capture photos, record videos directly into **Captures Gallery**, speak via two-way **Talk Mic**, or share a view-only **Audience Live Link**.

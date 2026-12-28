@@ -34,7 +34,7 @@
 
 Share any folder straight from your disk over **Local Wi-Fi (LAN)** for ultra-fast offline transfers, publish it worldwide over encrypted **HTTPS** using a **Single Shared Cloudflare Tunnel**, or turn phones and cameras into a **multi-camera Live Broadcast & Remote Shooting studio**—with no port forwarding, no account registration, and no file-size limits. With decentralized **Nostr-backed Permanent & Branded 14-char Short Links** (`https://p2p.zonu.win/#...`), clients and teammates get clean, 100% static, zero-database URLs that stay valid even after tunnel restarts or IP changes.
 
-Designed as a **cross-platform ecosystem** for **Windows, Linux, Android, and macOS** (with **Windows 10/11 `x64`**, **Linux `x64`**, and **Android `ARM64`** available now in `v1.0.0`, and **macOS Universal DMG** coming soon), Zonu P2P requires **zero installation for receivers**: anyone can open your shared files, stream media, upload deliverables, or preview live websites directly inside any modern web browser.
+Designed as a **cross-platform ecosystem** for **Windows, Linux, Android, and macOS** (with **Windows 10/11 `x64`**, **Linux `x64`**, and **Android Universal `ARM64 + ARMv7`** available now in `v1.0.0`, and **macOS Universal DMG** coming soon), Zonu P2P requires **zero installation for receivers**: anyone can open your shared files, stream media, upload deliverables, or preview live websites directly inside any modern web browser.
 
 ### One Lightweight App Replacing Four Tools
 
@@ -73,7 +73,7 @@ Download official, unmodified releases from the [Official Website](https://p2p.z
 | --- | :---: | --- | --- |
 | **Windows 10/11 (`x64`)** | **Available (`v1.0.0`)** | Setup `.exe`, MSI `.msi`, Portable `.exe` | Official native desktop releases ready below. |
 | **Linux (`x64`)** | **Available (`v1.0.0`)** | `.deb`, `.rpm`, `.AppImage` | Native packages for Ubuntu, Debian, Fedora, Arch & more. |
-| **Android (`ARM64`)** | **Available (`v1.0.0`)** | `.apk` | Native Tauri v2 Android app with foreground keep-alive service. |
+| **Android (`Universal — ARM64 + ARMv7`)** | **Available (`v1.0.0`)** | `.apk` | Native Tauri v2 Universal Android app with permanent release key & foreground keep-alive service. |
 | **macOS** *(Apple Silicon & Intel)* | **Coming Soon** | Universal `.dmg` | Native macOS package coming soon (Web Receiver works today in Safari). |
 | **Web Receiver (All OSes)** | **Available Now** | Any Modern Browser | Recipients on Windows, macOS, Linux, Android & iOS need zero install. |
 
@@ -87,7 +87,7 @@ Download official, unmodified releases from the [Official Website](https://p2p.z
 | **Linux Debian / Ubuntu (`.deb`)** | [`zonu-p2p.deb`](https://github.com/zonu-win/zonu-p2p/releases/download/v1.0.0/zonu-p2p.deb) | 4.17 MB<br /><sub>4,373,756 bytes</sub> | `DC44B8382C5E1E951EBA4206F323B7FBC9A9C10140DC64D07732F6FDA8A6F05E` |
 | **Linux Fedora / RHEL (`.rpm`)** | [`zonu-p2p.rpm`](https://github.com/zonu-win/zonu-p2p/releases/download/v1.0.0/zonu-p2p.rpm) | 4.22 MB<br /><sub>4,428,485 bytes</sub> | `702B7F2606C83E4F70BB3FC62A1DFCDC9614A3C8974215835A6BB800E151C089` |
 | **Linux Portable (`.AppImage`)** | [`zonu-p2p.AppImage`](https://github.com/zonu-win/zonu-p2p/releases/download/v1.0.0/zonu-p2p.AppImage) | 80.58 MB<br /><sub>84,494,840 bytes</sub> | `849DF4F93F4C39C128B1918A7F732C41D2F9C88FC9AFCDDEE1441D55D381A503` |
-| **Android ARM64 (`.apk`)** | [`zonu-p2p.apk`](https://github.com/zonu-win/zonu-p2p/releases/download/v1.0.0/zonu-p2p.apk) | 16.78 MB<br /><sub>17,596,101 bytes</sub> | `274A249A4B8D02D08BCEA734B35812474E6892E61521642438477FBBC7BA37BC` |
+| **Android Universal (`.apk`)** | [`zonu-p2p.apk`](https://github.com/zonu-win/zonu-p2p/releases/download/v1.0.0/zonu-p2p.apk) | 30.93 MB<br /><sub>32,431,972 bytes</sub> | `CCB8281C010C5D9ED044254BFBBBF534BC1DA818CBACA968E640199F8D662411` |
 
 <details>
 <summary><b>Verify Binary Integrity (PowerShell &amp; Linux SHA-256 Check)</b></summary>
@@ -377,7 +377,7 @@ flowchart LR
 
 | Specification | Details |
 | --- | --- |
-| **Target Platforms** | Windows 10/11 `x64`, Linux `x64` & Android `ARM64` (`v1.0.0` live) · macOS Universal DMG (coming soon) |
+| **Target Platforms** | Windows 10/11 `x64`, Linux `x64` & Android Universal `ARM64 + ARMv7` (`v1.0.0` live) · macOS Universal DMG (coming soon) |
 | **Web Receiver Compatibility** | Windows, macOS, Linux, Android & iOS (any modern browser, zero install) |
 | **Core Stack** | Rust (Tokio + Axum) + Tauri v2 + React + TypeScript + Tailwind CSS 4 |
 | **Build Optimization** | Native binary (`opt-level = "z"`, full LTO, stripped symbols) |
@@ -396,7 +396,7 @@ flowchart LR
 | --- | :---: | --- |
 | **Windows 10/11 (`x64`)** | Available (`v1.0.0`) | Setup `.exe`, MSI `.msi`, Portable `.exe` |
 | **Linux (`x64`)** | Available (`v1.0.0`) | `.deb`, `.rpm`, `.AppImage` |
-| **Android (`ARM64`)** | Available (`v1.0.0`) | `.apk` |
+| **Android (`Universal — ARM64 + ARMv7`)** | Available (`v1.0.0`) | `.apk` |
 | **macOS** | Coming Soon | Universal `.dmg` |
 
 Visitors on **macOS, Linux, iOS, and Android** can already browse, preview, download, upload, and test live websites through any web browser—no installation required.
