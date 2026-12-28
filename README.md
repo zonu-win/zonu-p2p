@@ -7,12 +7,13 @@
 **Direct P2P file sharing, multi-camera live broadcast, permanent decentralized links & live static website hosting straight from your PC.**
 
 [![Version](https://img.shields.io/badge/Version-v1.0.0-2563eb?style=for-the-badge)](https://github.com/zonu-win/zonu-p2p/releases)
+[![Downloads](https://img.shields.io/github/downloads/zonu-win/zonu-p2p/total?style=for-the-badge&color=0ea5e9&label=Downloads)](https://github.com/zonu-win/zonu-p2p/releases)
 [![Platforms](https://img.shields.io/badge/Platforms-Windows%20%7C%20macOS%20%7C%20Linux%20%7C%20Android-0284c7?style=for-the-badge)](https://p2p.zonu.win/download)
 [![License](https://img.shields.io/badge/License-100%25%20Freeware-16a34a?style=for-the-badge)](./LICENSE)
 [![Engine](https://img.shields.io/badge/Built%20With-Rust%20%2B%20Tauri%20v2-ea580c?style=for-the-badge&logo=rust&logoColor=white)](./docs/ARCHITECTURE.md)
 [![Privacy](https://img.shields.io/badge/Telemetry-Zero%20Tracking-7c3aed?style=for-the-badge)](./SECURITY.md)
 
-[What Is Zonu P2P?](#what-is-zonu-p2p) · [Use Cases](#what-can-you-use-zonu-p2p-for) · [Downloads](#cross-platform-downloads--availability) · [Screenshots](#interface--screenshots) · [Architecture](#how-it-works) · [FAQ](#frequently-asked-questions) · [Official Website](https://p2p.zonu.win/)
+[What Is Zonu P2P?](#what-is-zonu-p2p) · [Use Cases](#what-can-you-use-zonu-p2p-for) · [Downloads](#cross-platform-downloads--availability) · [Screenshots](#interface--screenshots) · [Architecture](#how-it-works) · [FAQ](#frequently-asked-questions) · [Discussions](https://github.com/zonu-win/zonu-p2p/discussions) · [Official Website](https://p2p.zonu.win/)
 
 <br />
 
@@ -34,6 +35,15 @@
 Share any folder straight from your disk over **Local Wi-Fi (LAN)** for ultra-fast offline transfers, publish it worldwide over encrypted **HTTPS** using a **Single Shared Cloudflare Tunnel**, or turn phones and cameras into a **multi-camera Live Broadcast & Remote Shooting studio**—with no port forwarding, no account registration, and no file-size limits. With decentralized **Nostr-backed Permanent & Branded 14-char Short Links** (`https://p2p.zonu.win/#...`), clients and teammates get clean, 100% static, zero-database URLs that stay valid even after tunnel restarts or IP changes.
 
 Designed as a **cross-platform ecosystem** for **Windows, Linux, Android, and macOS** (with **Windows 10/11 `x64`**, **Linux `x64`**, and **Android `ARM64`** available now in `v1.0.0`, and **macOS Universal DMG** coming soon), Zonu P2P requires **zero installation for receivers**: anyone can open your shared files, stream media, upload deliverables, or preview live websites directly inside any modern web browser.
+
+### One Lightweight App Replacing Four Tools
+
+| If you are looking for a free alternative to… | What Zonu P2P gives you instead |
+| --- | --- |
+| **WeTransfer / Google Drive / MEGA** | Direct P2P folder sharing straight from your disk with **0 MB cloud upload**, no file-size caps, in-browser media streaming, and ZIP downloads. |
+| **LocalSend / Snapdrop / SHAREit** | Ultra-fast **Local Wi-Fi (LAN)** transfers plus **Worldwide HTTPS** sharing where receivers need **zero app installation** (works in any browser). |
+| **ngrok / localtunnel / Surge** | Instant **Live Static Website Hosting** from any local folder with SPA fallback, Clean URLs, and **Nostr-backed Permanent Links** over one shared tunnel. |
+| **IP Webcam / DroidCam / Iriun** | Browser-based **Multi-Camera WebRTC Live Broadcast** with hardware H.264 priority, two-way Talk Mic, Audience Live Share, and phone-authorized **PC Control** recording. |
 
 ---
 
