@@ -185,7 +185,7 @@ A complete 22-screen tour of **Zonu P2P v1.0.0** — covering the Windows deskto
 - **Dual Worldwide HTTPS Broadcast Links** — Generates separate encrypted **`Camera Studio Link (Open on Phone)`** and **`Live Viewer Link (Share with Audience)`** URLs with quick **`Copy`**, **QR Code**, **Share**, and **Open** actions.
 - **Temporary & Permanent Modes** — Switch between instant disposable broadcast links and permanent Nostr-backed channels via **`Save Permanent Broadcast`**.
 - **Security & Studio Settings** — Configure **`Global Lock`**, output video/photo formats & quality in **`Broadcast Settings`**, and launch the live monitor with **`Open Live Mode →`**.
-- **Live Broadcast Flow Diagram** — Real-time status pipeline showing **`Camera Studio → Host PC Hub → Live Audience`**, **`Connected Cameras (0/6)`**, **`Broadcast Tunnel`**, and **`Live Viewers`**.
+- **Live Broadcast Flow Diagram** — Real-time status pipeline showing **`Camera Studio → Host PC Hub → Live Audience`**, **`Connected Cameras`**, **`Broadcast Tunnel`**, and **`Live Viewers`**.
 
 ---
 
@@ -193,7 +193,7 @@ A complete 22-screen tour of **Zonu P2P v1.0.0** — covering the Windows deskto
 
 ![Live Mode — Phone Live Mode Preview](../.github/assets/screenshots/18-live-mode-phone-live.png)
 
-- **Multi-Camera Live Grid** — Monitor up to 6 connected devices (`Live Cameras 1/6`) with automatic smart device naming (e.g., `Xiaomi 2109119DG`), resolution/orientation readout (`720p · Portrait`), and one-click **`Share Live`** audience sharing.
+- **Multi-Camera Live Grid** — Monitor multiple connected devices simultaneously in an auto-fitting responsive grid with automatic smart device naming (e.g., `Xiaomi 2109119DG`), resolution/orientation readout (`720p · Portrait`), and one-click **`Share Live`** audience sharing.
 - **Privacy-First `Phone Live Mode`** — Displays live video preview on PC while keeping camera recordings local to the phone until the operator switches to PC Control on their device.
 - **Live Controls** — Includes two-way **`Talk Mic`**, manual orientation/rotation, audio mute/unmute, fullscreen view, refresh, and **`Disconnect`** (moves paused devices to the **`Disconnected`** tab for instant reconnect).
 

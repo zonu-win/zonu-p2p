@@ -171,7 +171,7 @@ Explore the real **Zonu P2P v1.0.0** desktop, Live Broadcast Studio, Mobile Came
     </td>
     <td width="50%" align="center">
       <img src=".github/assets/screenshots/19-live-mode-pc-control.png" alt="Live Mode — PC Control Active Remote Shooting" /><br />
-      <sub><b>Live Mode (PC Control Active)</b> — Watch up to 6 connected phones live (<code>720p</code>) and remotely trigger <code>Photo → PC</code>, <code>Record → PC</code>, camera <code>Flip</code>, <code>Flash</code>, and two-way <code>Talk Mic</code> straight from your computer.</sub>
+      <sub><b>Live Mode (PC Control Active)</b> — Monitor multiple connected phones &amp; cameras simultaneously in an auto-fitting live grid (<code>720p</code>) and remotely trigger <code>Photo → PC</code>, <code>Record → PC</code>, camera <code>Flip</code>, <code>Flash</code>, and two-way <code>Talk Mic</code> straight from your computer.</sub>
     </td>
   </tr>
 </table>
