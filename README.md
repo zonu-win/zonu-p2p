@@ -81,14 +81,14 @@ Download official, unmodified releases from the [Official Website](https://p2p.z
 
 | Platform & Edition | Filename | Size | SHA-256 Checksum |
 | --- | --- | --- | --- |
-| **Windows Setup (`.exe`)** | [`zonu-p2p-setup.exe`](https://github.com/zonu-win/zonu-p2p/releases/download/v1.0.0/zonu-p2p-setup.exe) | 3.73 MB<br /><sub>3,916,405 bytes</sub> | `8F5F7D4B198C341E4DE5F1DCE5DFC138DD9549FB697E9F96C866FF1213E8E438` |
-| **Windows MSI (`.msi`)** | [`zonu-p2p.msi`](https://github.com/zonu-win/zonu-p2p/releases/download/v1.0.0/zonu-p2p.msi) | 5.62 MB<br /><sub>5,890,048 bytes</sub> | `031D8338602C4208237618E5F8EE12D46BFB5E259318859585AA6AA50FE9C4CC` |
-| **Windows Portable (`.exe`)** | [`zonu-p2p-portable.exe`](https://github.com/zonu-win/zonu-p2p/releases/download/v1.0.0/zonu-p2p-portable.exe) | 9.56 MB<br /><sub>10,025,984 bytes</sub> | `22623B4DC4CFEB45A06DC4D2A66B471419EAE7BC52E3E0A8A97A39454575F17E` |
-| **macOS Universal (`.dmg`)** | [`zonu-p2p.dmg`](https://github.com/zonu-win/zonu-p2p/releases/download/v1.0.0/zonu-p2p.dmg) | 10.52 MB<br /><sub>11,034,295 bytes</sub> | `D9F6E9B7DBFC738ACD771D7054DBDDA9B8D47FEE5A0398F512A50693490FC232` |
-| **Linux Debian / Ubuntu (`.deb`)** | [`zonu-p2p.deb`](https://github.com/zonu-win/zonu-p2p/releases/download/v1.0.0/zonu-p2p.deb) | 4.17 MB<br /><sub>4,373,756 bytes</sub> | `DC44B8382C5E1E951EBA4206F323B7FBC9A9C10140DC64D07732F6FDA8A6F05E` |
-| **Linux Fedora / RHEL (`.rpm`)** | [`zonu-p2p.rpm`](https://github.com/zonu-win/zonu-p2p/releases/download/v1.0.0/zonu-p2p.rpm) | 4.22 MB<br /><sub>4,428,485 bytes</sub> | `702B7F2606C83E4F70BB3FC62A1DFCDC9614A3C8974215835A6BB800E151C089` |
-| **Linux Portable (`.AppImage`)** | [`zonu-p2p.AppImage`](https://github.com/zonu-win/zonu-p2p/releases/download/v1.0.0/zonu-p2p.AppImage) | 80.58 MB<br /><sub>84,494,840 bytes</sub> | `849DF4F93F4C39C128B1918A7F732C41D2F9C88FC9AFCDDEE1441D55D381A503` |
-| **Android Universal (`.apk`)** | [`zonu-p2p.apk`](https://github.com/zonu-win/zonu-p2p/releases/download/v1.0.0/zonu-p2p.apk) | 30.93 MB<br /><sub>32,431,972 bytes</sub> | `CCB8281C010C5D9ED044254BFBBBF534BC1DA818CBACA968E640199F8D662411` |
+| **Windows Setup (`.exe`)** | [`zonu-p2p-setup.exe`](https://github.com/zonu-win/zonu-p2p/releases/download/v1.0.0/zonu-p2p-setup.exe) | 3.74 MB<br /><sub>3,917,081 bytes</sub> | `D8DDC1F894F7DDEFBDF29E06521767B2C287FB996A7DA1FA1F7BFD28BDC462EF` |
+| **Windows MSI (`.msi`)** | [`zonu-p2p.msi`](https://github.com/zonu-win/zonu-p2p/releases/download/v1.0.0/zonu-p2p.msi) | 5.62 MB<br /><sub>5,894,144 bytes</sub> | `21BC98B3E9BD19B421B340D8A66B226617F192659A8E96EA02EB3CD90112C309` |
+| **Windows Portable (`.exe`)** | [`zonu-p2p-portable.exe`](https://github.com/zonu-win/zonu-p2p/releases/download/v1.0.0/zonu-p2p-portable.exe) | 9.56 MB<br /><sub>10,027,520 bytes</sub> | `8AE390C379C22D56890181BE9AFF50C9460B1F93DA053149BAEF625676387667` |
+| **macOS Universal (`.dmg`)** | [`zonu-p2p.dmg`](https://github.com/zonu-win/zonu-p2p/releases/download/v1.0.0/zonu-p2p.dmg) | 10.53 MB<br /><sub>11,038,141 bytes</sub> | `63ED908FB6F34434BEEDDE74FC23517A893D0288D255A6DA555798DA88AF8BC2` |
+| **Linux Debian / Ubuntu (`.deb`)** | [`zonu-p2p.deb`](https://github.com/zonu-win/zonu-p2p/releases/download/v1.0.0/zonu-p2p.deb) | 4.17 MB<br /><sub>4,373,804 bytes</sub> | `7F88E147C9D8DC0D7B8037DF548BEB9045BFFD8539C74147399FCF3333E3FCEE` |
+| **Linux Fedora / RHEL (`.rpm`)** | [`zonu-p2p.rpm`](https://github.com/zonu-win/zonu-p2p/releases/download/v1.0.0/zonu-p2p.rpm) | 4.22 MB<br /><sub>4,427,041 bytes</sub> | `233B9AC5DEBFFE80367FCDBBD3EF3753C8710DD588866085EA9128CB93791E1B` |
+| **Linux Portable (`.AppImage`)** | [`zonu-p2p.AppImage`](https://github.com/zonu-win/zonu-p2p/releases/download/v1.0.0/zonu-p2p.AppImage) | 80.58 MB<br /><sub>84,494,840 bytes</sub> | `4E4453F5FAD179FDD35CE03AE953F6188C5B86536C5F89FBE07DF734BE0DB59A` |
+| **Android Universal (`.apk`)** | [`zonu-p2p.apk`](https://github.com/zonu-win/zonu-p2p/releases/download/v1.0.0/zonu-p2p.apk) | 30.92 MB<br /><sub>32,423,780 bytes</sub> | `EFEDF72D35A4EA8473139D0A9793EABA180688F24717E3A17B86EF22CC9353F0` |
 
 <details>
 <summary><b>Verify Binary Integrity (PowerShell &amp; Linux SHA-256 Check)</b></summary>
