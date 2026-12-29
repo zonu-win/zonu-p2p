@@ -34,7 +34,7 @@
 
 Share any folder straight from your disk over **Local Wi-Fi (LAN)** for ultra-fast offline transfers, publish it worldwide over encrypted **HTTPS** using a **Single Shared Cloudflare Tunnel**, or turn phones and cameras into a **multi-camera Live Broadcast & Remote Shooting studio**—with no port forwarding, no account registration, and no file-size limits. With decentralized **Nostr-backed Permanent & Branded 14-char Short Links** (`https://p2p.zonu.win/#...`), clients and teammates get clean, 100% static, zero-database URLs that stay valid even after tunnel restarts or IP changes.
 
-Designed as a **cross-platform ecosystem** for **Windows, Linux, Android, and macOS** (with **Windows 10/11 `x64`**, **Linux `x64`**, and **Android Universal `ARM64 + ARMv7`** available now in `v1.0.0`, and **macOS Universal DMG** coming soon), Zonu P2P requires **zero installation for receivers**: anyone can open your shared files, stream media, upload deliverables, or preview live websites directly inside any modern web browser.
+Designed as a **cross-platform ecosystem** for **Windows, macOS, Linux, and Android** (**Windows 10/11 `x64`**, **macOS Universal `Apple Silicon + Intel`**, **Linux `x64`**, and **Android Universal `ARM64 + ARMv7`** — all available now in `v1.0.0`), Zonu P2P requires **zero installation for receivers**: anyone can open your shared files, stream media, upload deliverables, or preview live websites directly inside any modern web browser.
 
 ### One Lightweight App Replacing Four Tools
 
@@ -74,7 +74,7 @@ Download official, unmodified releases from the [Official Website](https://p2p.z
 | **Windows 10/11 (`x64`)** | **Available (`v1.0.0`)** | Setup `.exe`, MSI `.msi`, Portable `.exe` | Official native desktop releases ready below. |
 | **Linux (`x64`)** | **Available (`v1.0.0`)** | `.deb`, `.rpm`, `.AppImage` | Native packages for Ubuntu, Debian, Fedora, Arch & more. |
 | **Android (`Universal — ARM64 + ARMv7`)** | **Available (`v1.0.0`)** | `.apk` | Native Tauri v2 Universal Android app with permanent release key & foreground keep-alive service. |
-| **macOS** *(Apple Silicon & Intel)* | **Coming Soon** | Universal `.dmg` | Native macOS package coming soon (Web Receiver works today in Safari). |
+| **macOS** *(Apple Silicon & Intel)* | **Available (`v1.0.0`)** | Universal `.dmg` | Native Universal macOS desktop package (`aarch64` + `x86_64`). |
 | **Web Receiver (All OSes)** | **Available Now** | Any Modern Browser | Recipients on Windows, macOS, Linux, Android & iOS need zero install. |
 
 ### Official `v1.0.0` Packages & SHA-256 Checksums
@@ -84,6 +84,7 @@ Download official, unmodified releases from the [Official Website](https://p2p.z
 | **Windows Setup (`.exe`)** | [`zonu-p2p-setup.exe`](https://github.com/zonu-win/zonu-p2p/releases/download/v1.0.0/zonu-p2p-setup.exe) | 3.73 MB<br /><sub>3,916,405 bytes</sub> | `8F5F7D4B198C341E4DE5F1DCE5DFC138DD9549FB697E9F96C866FF1213E8E438` |
 | **Windows MSI (`.msi`)** | [`zonu-p2p.msi`](https://github.com/zonu-win/zonu-p2p/releases/download/v1.0.0/zonu-p2p.msi) | 5.62 MB<br /><sub>5,890,048 bytes</sub> | `031D8338602C4208237618E5F8EE12D46BFB5E259318859585AA6AA50FE9C4CC` |
 | **Windows Portable (`.exe`)** | [`zonu-p2p-portable.exe`](https://github.com/zonu-win/zonu-p2p/releases/download/v1.0.0/zonu-p2p-portable.exe) | 9.56 MB<br /><sub>10,025,984 bytes</sub> | `22623B4DC4CFEB45A06DC4D2A66B471419EAE7BC52E3E0A8A97A39454575F17E` |
+| **macOS Universal (`.dmg`)** | [`zonu-p2p.dmg`](https://github.com/zonu-win/zonu-p2p/releases/download/v1.0.0/zonu-p2p.dmg) | 10.52 MB<br /><sub>11,034,295 bytes</sub> | `D9F6E9B7DBFC738ACD771D7054DBDDA9B8D47FEE5A0398F512A50693490FC232` |
 | **Linux Debian / Ubuntu (`.deb`)** | [`zonu-p2p.deb`](https://github.com/zonu-win/zonu-p2p/releases/download/v1.0.0/zonu-p2p.deb) | 4.17 MB<br /><sub>4,373,756 bytes</sub> | `DC44B8382C5E1E951EBA4206F323B7FBC9A9C10140DC64D07732F6FDA8A6F05E` |
 | **Linux Fedora / RHEL (`.rpm`)** | [`zonu-p2p.rpm`](https://github.com/zonu-win/zonu-p2p/releases/download/v1.0.0/zonu-p2p.rpm) | 4.22 MB<br /><sub>4,428,485 bytes</sub> | `702B7F2606C83E4F70BB3FC62A1DFCDC9614A3C8974215835A6BB800E151C089` |
 | **Linux Portable (`.AppImage`)** | [`zonu-p2p.AppImage`](https://github.com/zonu-win/zonu-p2p/releases/download/v1.0.0/zonu-p2p.AppImage) | 80.58 MB<br /><sub>84,494,840 bytes</sub> | `849DF4F93F4C39C128B1918A7F732C41D2F9C88FC9AFCDDEE1441D55D381A503` |
@@ -104,7 +105,10 @@ Get-FileHash .\zonu-p2p-portable.exe -Algorithm SHA256
 ```
 
 ```bash
-# Linux / macOS
+# macOS
+shasum -a 256 zonu-p2p.dmg
+
+# Linux
 sha256sum zonu-p2p.deb zonu-p2p.rpm zonu-p2p.AppImage zonu-p2p.apk
 ```
 
@@ -377,7 +381,7 @@ flowchart LR
 
 | Specification | Details |
 | --- | --- |
-| **Target Platforms** | Windows 10/11 `x64`, Linux `x64` & Android Universal `ARM64 + ARMv7` (`v1.0.0` live) · macOS Universal DMG (coming soon) |
+| **Target Platforms** | Windows 10/11 `x64`, macOS Universal (`Apple Silicon + Intel`), Linux `x64` & Android Universal `ARM64 + ARMv7` (`v1.0.0` live) |
 | **Web Receiver Compatibility** | Windows, macOS, Linux, Android & iOS (any modern browser, zero install) |
 | **Core Stack** | Rust (Tokio + Axum) + Tauri v2 + React + TypeScript + Tailwind CSS 4 |
 | **Build Optimization** | Native binary (`opt-level = "z"`, full LTO, stripped symbols) |
@@ -397,7 +401,7 @@ flowchart LR
 | **Windows 10/11 (`x64`)** | Available (`v1.0.0`) | Setup `.exe`, MSI `.msi`, Portable `.exe` |
 | **Linux (`x64`)** | Available (`v1.0.0`) | `.deb`, `.rpm`, `.AppImage` |
 | **Android (`Universal — ARM64 + ARMv7`)** | Available (`v1.0.0`) | `.apk` |
-| **macOS** | Coming Soon | Universal `.dmg` |
+| **macOS** *(Apple Silicon & Intel)* | Available (`v1.0.0`) | Universal `.dmg` |
 
 Visitors on **macOS, Linux, iOS, and Android** can already browse, preview, download, upload, and test live websites through any web browser—no installation required.
 
@@ -462,7 +466,7 @@ Read all 13 detailed Q&As in [`docs/FAQ.md`](./docs/FAQ.md).
 | [`docs/FAQ.md`](./docs/FAQ.md) | 13 detailed answers on features, live broadcast, licensing, safety & verification |
 | [`CHANGELOG.md`](./CHANGELOG.md) | Release history and `v1.0.0` highlights |
 | [`SECURITY.md`](./SECURITY.md) | Vulnerability reporting & SHA-256 verification policy |
-| [`SHA256SUMS.txt`](./SHA256SUMS.txt) | Official cryptographic checksums for all Windows, Linux & Android `v1.0.0` binaries |
+| [`SHA256SUMS.txt`](./SHA256SUMS.txt) | Official cryptographic checksums for all Windows, macOS, Linux & Android `v1.0.0` binaries |
 | [`LICENSE`](./LICENSE) | 100% Freeware End-User License Agreement (EULA) |
 
 ---
